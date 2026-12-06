@@ -1,133 +1,100 @@
 {
-  "last_updated": "2026-12-05 15:20:59",
+  "last_updated": "2026-12-06 15:07:15",
   "items": [
     {
       "source": "Hacker News",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "title_zh": "人工智能是否重新发现了美国国家安全局自2015年以来就已知的加密攻击？",
-      "url": "https://an.dywa.ng/ecc.html",
-      "points": 854,
-      "comments": 595,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title_zh": "Anthropic和OpenAI关于密码学最新进展的联合声明",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "points": 1050,
+      "comments": 717,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "Intellectual Debt After Generative AI",
-      "title_zh": "生成式人工智能之后的知识债务",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "points": 550,
-      "comments": 378,
+      "title": "Owls in Towels",
+      "title_zh": "毛巾里的猫头鹰",
+      "url": "https://owlsintowels.org/",
+      "points": 403,
+      "comments": 42,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "title_zh": "CleanYourTV：从安卓电视和谷歌电视中移除广告和臃肿软件",
-      "url": "https://cleanyour.tv",
-      "points": 492,
-      "comments": 169,
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "title_zh": "Mistral Vibe：用于庞大代码库的编码代理",
+      "url": "https://mistral.ai/products/vibe/",
+      "points": 377,
+      "comments": 131,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "title_zh": "我的OpenAI Dot在未经我询问的情况下有了一个发现",
-      "url": "https://echo.ls/dots-cwc/",
-      "points": 465,
-      "comments": 193,
+      "title": "Yes, P-256 is probably cooked",
+      "title_zh": "是的，P-256可能已经被破解了。",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "points": 291,
+      "comments": 155,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "title_zh": "你们堕入了哪一种三位一体的异端？",
-      "url": "https://blesswrong.com",
-      "points": 446,
-      "comments": 339,
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "title_zh": "OpenBridge，工业用户界面的现代化标准",
+      "url": "https://www.openbridge.no",
+      "points": 266,
+      "comments": 49,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "title_zh": "我刚刚从一个可靠的渠道获悉，ECC P-256已被破解。",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "points": 385,
-      "comments": 176,
+      "title": "The bitter lesson for agent memory",
+      "title_zh": "代理记忆的惨痛教训",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "points": 246,
+      "comments": 81,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "Claude still falls for old jailbreak exploits",
-      "title_zh": "克劳德仍然中招于旧的越狱漏洞利用",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "points": 344,
-      "comments": 193,
+      "title": "The need for at least a third mobile OS option",
+      "title_zh": "至少需要第三种移动操作系统选项",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "points": 211,
+      "comments": 149,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "An OS with no threads: The Actor Model",
-      "title_zh": "没有线程的操作系统：Actor 模型",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "points": 323,
-      "comments": 143,
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "title_zh": "DKIM的推出时机不佳；或者，CVE-2008-0166 20周年快乐",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "points": 203,
+      "comments": 35,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "title_zh": "Show HN：Weavon，9.3 MB的Rust代码实现了99.93%的Pandoc功能，速度提升15-50倍，无需TeX即可生成PDF",
-      "url": "https://github.com/weavon/weavon",
-      "points": 267,
-      "comments": 123,
-      "region": "Global",
-      "published": null,
-      "summary": ""
-    },
-    {
-      "source": "Hacker News",
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "title_zh": "卡车事故导致珍贵书籍被毁，奥克兰男子的未来岌岌可危",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "points": 240,
-      "comments": 72,
-      "region": "Global",
-      "published": null,
-      "summary": ""
-    },
-    {
-      "source": "Hacker News",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "title_zh": "如何使用 P‑256、ED25519 和 Curve25519 查找和升级 SSH 和 PGP 密钥",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "points": 219,
-      "comments": 91,
-      "region": "Global",
-      "published": null,
-      "summary": ""
-    },
-    {
-      "source": "Hacker News",
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "title_zh": "我们的下一章：Thunderbird Technologies Corporation",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "points": 207,
+      "title": "Cryptography rumors are getting more specific",
+      "title_zh": "加密技术方面的传闻正变得越来越具体",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "points": 173,
       "comments": 121,
       "region": "Global",
       "published": null,
@@ -135,41 +102,128 @@
     },
     {
       "source": "Hacker News",
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "title_zh": "Wax：一种易于使用的 WebAssembly 语法",
-      "url": "https://tarides.com/blog/2026-11-26-wax/",
-      "points": 198,
-      "comments": 46,
+      "title": "I gave Claude a $100 drone and some instructions",
+      "title_zh": "我给了克劳德一台 100 美元的无人机和一些使用说明。",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "points": 146,
+      "comments": 47,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "The spectrum between coding and vibe coding",
-      "title_zh": "编码与氛围编码之间的谱系",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "points": 183,
-      "comments": 110,
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "title_zh": "MAI Transcribe 2.5：语音识别的新疆域",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "points": 140,
+      "comments": 32,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "Hacker News",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "title_zh": "OpenAI：平滑四维庞加莱猜想被证伪 [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "points": 162,
-      "comments": 86,
+      "title": "Science fiction for people who hate science fiction",
+      "title_zh": "适合讨厌科幻小说的人看的科幻小说",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "points": 107,
+      "comments": 165,
+      "region": "Global",
+      "published": null,
+      "summary": ""
+    },
+    {
+      "source": "Hacker News",
+      "title": "Open Music Theory",
+      "title_zh": "乐理",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "points": 107,
+      "comments": 20,
+      "region": "Global",
+      "published": null,
+      "summary": ""
+    },
+    {
+      "source": "Hacker News",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "title_zh": "运行 Linux 7.3 的原装 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "points": 106,
+      "comments": 30,
+      "region": "Global",
+      "published": null,
+      "summary": ""
+    },
+    {
+      "source": "Hacker News",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "title_zh": "盖亚卫星揭示了银河系及更遥远星系中20亿颗恒星的分布图",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "points": 93,
+      "comments": 32,
       "region": "Global",
       "published": null,
       "summary": ""
     },
     {
       "source": "TechCrunch",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title_zh": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "region": "Global",
+      "published": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "source": "TechCrunch",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "title_zh": "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "region": "Global",
+      "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
+      "source": "TechCrunch",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "title_zh": "XGIMI Elfin Flip 4K投影仪评测：小巧机身，画质惊艳",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "region": "Global",
+      "published": "Sat, 05 Dec 2026 17:00:00 +0000",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors."
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Jensen Huang does not recall",
+      "title_zh": "Jensen Huang 不记得了",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "region": "Global",
+      "published": "Sat, 05 Dec 2026 16:45:11 +0000",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "title_zh": "Pebble的75美元戒指将AI代理置于您的指尖",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "region": "Global",
+      "published": "Sat, 05 Dec 2026 16:15:00 +0000",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI."
+    },
+    {
+      "source": "TechCrunch",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "title_zh": "另外8款充分利用iPhone Duo折叠屏的应用程序",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "region": "Global",
+      "published": "Sat, 05 Dec 2026 15:18:36 +0000",
+      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable."
+    },
+    {
+      "source": "TechCrunch",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "title_zh": "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。",
+      "title_zh": "在新的SEC备案文件中，随着黄仁勋调查的继续，Nvidia将矛头指向了自己的高管。",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "region": "Global",
       "published": "Sat, 05 Dec 2026 01:29:08 +0000",
@@ -196,263 +250,236 @@
     {
       "source": "TechCrunch",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "title_zh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都对芯片“饥渴难耐”",
+      "title_zh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望芯片",
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "region": "Global",
       "published": "Fri, 04 Dec 2026 22:07:35 +0000",
       "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory."
     },
     {
-      "source": "TechCrunch",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "title_zh": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "The Verge",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "title_zh": "布鲁克林艺术空间在举办Palantir假日派对后遭遇强烈反弹",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "region": "Global",
-      "published": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+      "published": "2026-12-05T17:46:47-05:00",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]"
     },
     {
-      "source": "TechCrunch",
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "title_zh": "在Tiger Global遭遇挫折后，印度为全球初创企业投资者提供了更清晰的税务指南",
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "source": "The Verge",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "title_zh": "Yo，有史以来最无聊的应用程序之一，又回来了",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
       "region": "Global",
-      "published": "Fri, 04 Dec 2026 20:51:06 +0000",
-      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
+      "published": "2026-12-05T15:55:57-05:00",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but [&#8230;]"
     },
     {
-      "source": "TechCrunch",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "title_zh": "黄仁勋的证词让英伟达的麻烦变得更大",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "The Verge",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "title_zh": "《堡垒之夜》以全新玩法开启“下一个时代”",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "region": "Global",
-      "published": "Fri, 04 Dec 2026 18:52:15 +0000",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+      "published": "2026-12-05T15:33:04-05:00",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a [&#8230;]"
     },
     {
-      "source": "TechCrunch",
-      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-      "title_zh": "不，亚马逊并没有裁掉Goodreads的整个工程团队（只是其中一些人）",
-      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "source": "The Verge",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "title_zh": "OpenAI和Anthropic发现了互联网加密技术的“弱点”",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "region": "Global",
-      "published": "Fri, 04 Dec 2026 14:29:53 +0000",
-      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads."
+      "published": "2026-12-05T14:49:32-05:00",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]"
     },
     {
-      "source": "TechCrunch",
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "title_zh": "新许可法案将给数据中心和初创企业带来重大变化",
-      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "source": "The Verge",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "title_zh": "Telepathic Instruments联合创始人Charl Laubscher对自己的Google依赖程度感到“恶心”",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
       "region": "Global",
-      "published": "Fri, 04 Dec 2026 14:14:01 +0000",
-      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike."
+      "published": "2026-12-05T11:00:00-05:00",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching [&#8230;]"
     },
     {
-      "source": "TechCrunch",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "title_zh": "人工智能失控的最大障碍是支付算力费用",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "The Verge",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "title_zh": "Hallmark的PlayStation装饰品是一款出色的游戏机仿制品，售价仅20美元",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
       "region": "Global",
-      "published": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+      "published": "2026-12-05T10:58:00-05:00",
+      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. [&#8230;]"
+    },
+    {
+      "source": "The Verge",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "title_zh": "Odyssey首席执行官Oliver Cameron教您如何训练机器人",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "region": "Global",
+      "published": "2026-12-05T10:00:00-05:00",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]"
+    },
+    {
+      "source": "The Verge",
+      "title": "Solitaire is having a moment",
+      "title_zh": "接龙正当红",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "region": "Global",
+      "published": "2026-12-05T08:00:00-05:00",
+      "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there [&#8230;]"
+    },
+    {
+      "source": "The Verge",
+      "title": "A great new app for saving almost anything",
+      "title_zh": "一款出色的新应用，几乎可以保存任何内容",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "region": "Global",
+      "published": "2026-12-05T08:00:00-05:00",
+      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade [&#8230;]"
     },
     {
       "source": "The Verge",
       "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "title_zh": "Chamberlain 正在授予自己对您数据的永久许可，并可能使用这些数据来训练人工智能",
+      "title_zh": "Chamberlain 正在为自己授予对您数据的永久许可，并可能使用这些数据来训练人工智能",
       "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
       "region": "Global",
       "published": "2026-12-04T18:32:35-05:00",
       "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]"
     },
     {
-      "source": "The Verge",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "title_zh": "台积电在亚利桑那州开工建设第五座芯片制造厂",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source": "Product Hunt",
+      "title": "Clipjack",
+      "title_zh": "Clipjack",
+      "url": "https://www.producthunt.com/products/clipjack",
       "region": "Global",
-      "published": "2026-12-04T17:57:28-05:00",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]"
-    },
-    {
-      "source": "The Verge",
-      "title": "Drugs aren’t good for everyone",
-      "title_zh": "药物并不适合所有人",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "region": "Global",
-      "published": "2026-12-04T17:57:14-05:00",
-      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. [&#8230;]"
-    },
-    {
-      "source": "The Verge",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "title_zh": "前NASA承包商承认曾试图在Facebook上出售被盗的火星车车轮",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "region": "Global",
-      "published": "2026-12-04T16:42:36-05:00",
-      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and [&#8230;]"
-    },
-    {
-      "source": "The Verge",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "title_zh": "The Verge 2026年节日礼品指南",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "region": "Global",
-      "published": "2026-12-04T14:27:07-05:00",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]"
-    },
-    {
-      "source": "The Verge",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "title_zh": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "region": "Global",
-      "published": "2026-12-04T13:45:03-05:00",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]"
-    },
-    {
-      "source": "The Verge",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "title_zh": "苹果最新款入门级AirPods现正特价促销，仅售99美元",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "region": "Global",
-      "published": "2026-12-04T12:53:03-05:00",
-      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 [&#8230;]"
-    },
-    {
-      "source": "The Verge",
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
-      "title_zh": "Sonos在其iOS应用程序中添加了iPhone主屏幕小部件",
-      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-      "region": "Global",
-      "published": "2026-12-04T11:00:12-05:00",
-      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos [&#8230;]"
-    },
-    {
-      "source": "The Verge",
-      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-      "title_zh": "《超人总动员》的导演为Netflix打造了一部精彩的科幻喜剧片",
-      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-      "region": "Global",
-      "published": "2026-12-04T11:00:00-05:00",
-      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film [&#8230;]"
-    },
-    {
-      "source": "The Verge",
-      "title": "Jensen Huang’s testimony does not compute",
-      "title_zh": "黄仁勋的证词站不住脚",
-      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-      "region": "Global",
-      "published": "2026-12-04T10:03:43-05:00",
-      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]"
+      "published": "2026-11-18T14:08:14-08:00",
+      "summary": "<p>\n            Turn GTA VI streams into clips people replay\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/clipjack?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1322203?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "Product Hunt",
-      "title": "Deeta",
-      "title_zh": "Deeta",
-      "url": "https://www.producthunt.com/products/deeta",
+      "title": "Hannes Free Music Tools",
+      "title_zh": "Hannes免费音乐工具",
+      "url": "https://www.producthunt.com/products/hannes-free-music-tools",
       "region": "Global",
-      "published": "2026-12-03T11:55:44-08:00",
-      "summary": "<p>\n            Remembers what you need to know about your contacts\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/deeta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1342382?app_id=339\">Link</a>\n          </p>"
+      "published": "2026-11-29T00:56:33-08:00",
+      "summary": "<p>\n            8 instant Rust-WASM browser music tools\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/hannes-free-music-tools?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1335484?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "Product Hunt",
-      "title": "Pictory",
-      "title_zh": "Pictory",
-      "url": "https://www.producthunt.com/products/pictory",
+      "title": "posy",
+      "title_zh": "位置Y",
+      "url": "https://www.producthunt.com/products/posy-3",
       "region": "Global",
-      "published": "2026-11-27T09:12:04-08:00",
-      "summary": "<p>\n            Make complete videos in Pictory, Claude, or ChatGPT\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/pictory?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1333591?app_id=339\">Link</a>\n          </p>"
+      "published": "2026-11-21T01:48:14-08:00",
+      "summary": "<p>\n            Say how you feel, and posy grows the flowers that say it\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/posy-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1325130?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "Product Hunt",
-      "title": "SoduWork",
-      "title_zh": "SoduWork",
-      "url": "https://www.producthunt.com/products/soduwork",
+      "title": "CybeDefend Open Source",
+      "title_zh": "CybeDefend开源",
+      "url": "https://www.producthunt.com/products/cybedefend",
       "region": "Global",
-      "published": "2026-11-03T03:31:14-08:00",
-      "summary": "<p>\n            AI that works for every role\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1302849?app_id=339\">Link</a>\n          </p>"
+      "published": "2026-11-09T06:32:43-08:00",
+      "summary": "<p>\n            The open source Snyk alternative your coding agent runs\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/cybedefend?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1310127?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "Product Hunt",
-      "title": "Padistry",
-      "title_zh": "稻田",
-      "url": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
+      "title": "Molmo 3",
+      "title_zh": "Molmo 3",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
       "region": "Global",
-      "published": "2026-12-03T07:31:12-08:00",
-      "summary": "<p>\n            Textures and shortcuts for your Mac trackpad\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/padistry-trackpad-haptics-gestures?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1342088?app_id=339\">Link</a>\n          </p>"
+      "published": "2026-12-03T22:31:39-08:00",
+      "summary": "<p>\n            Open 4B/8B vision-language models with 3D grounding\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/allen-institute-of-artificial-intelligence?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1342905?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "Product Hunt",
-      "title": "finerd split",
-      "title_zh": "更细的分割",
-      "url": "https://www.producthunt.com/products/finerd-split",
+      "title": "Marsell",
+      "title_zh": "Marsell",
+      "url": "https://www.producthunt.com/products/marsell",
       "region": "Global",
-      "published": "2026-11-27T02:48:43-08:00",
-      "summary": "<p>\n            An AI agent for splitting expenses in your group chat\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/finerd-split?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1333200?app_id=339\">Link</a>\n          </p>"
+      "published": "2026-10-26T20:23:06-07:00",
+      "summary": "<p>\n            Content, marketing and sales on autopilot\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/marsell?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1294053?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "Product Hunt",
-      "title": "Mikama for Stripe",
-      "title_zh": "适用于 Stripe 的 Mikama",
-      "url": "https://www.producthunt.com/products/mikama-for-stripe",
+      "title": "DockDoor Pro",
+      "title_zh": "DockDoor Pro",
+      "url": "https://www.producthunt.com/products/dockdoor-pro",
       "region": "Global",
-      "published": "2026-11-04T08:09:56-08:00",
-      "summary": "<p>\n            Turn your Stripe Dashboard into a full set of books\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/mikama-for-stripe?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1304445?app_id=339\">Link</a>\n          </p>"
+      "published": "2026-12-01T18:03:22-08:00",
+      "summary": "<p>\n            A Mac Dock with window previews, on every display\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/dockdoor-pro?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1339434?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "Product Hunt",
-      "title": "MiniMax M4",
-      "title_zh": "MiniMax M4",
-      "url": "https://www.producthunt.com/products/minimax",
+      "title": "Backup Atlas",
+      "title_zh": "备份图谱",
+      "url": "https://www.producthunt.com/products/backup-atlas",
       "region": "Global",
-      "published": "2026-12-03T17:07:34-08:00",
-      "summary": "<p>\n            Scaling intelligence under compute constraints\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/minimax?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1342606?app_id=339\">Link</a>\n          </p>"
+      "published": "2026-11-30T05:47:35-08:00",
+      "summary": "<p>\n            Menu-bar companion for Apple's Time Machine\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/backup-atlas?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1337092?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "Product Hunt",
-      "title": "NotchOne",
-      "title_zh": "NotchOne",
-      "url": "https://www.producthunt.com/products/notchone",
+      "title": "Excalideo",
+      "title_zh": "Excalideo",
+      "url": "https://www.producthunt.com/products/excalideo",
       "region": "Global",
-      "published": "2026-12-02T04:16:28-08:00",
-      "summary": "<p>\n            Claude Code and Codex, living in your notch\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/notchone?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1340173?app_id=339\">Link</a>\n          </p>"
+      "published": "2026-11-30T15:47:54-08:00",
+      "summary": "<p>\n            The video editor for humans and AI agents\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/excalideo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1337833?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "Product Hunt",
-      "title": "Laravel Go",
-      "title_zh": "Laravel Go",
-      "url": "https://www.producthunt.com/products/laravel-framework",
+      "title": "ccdeck",
+      "title_zh": "ccdeck",
+      "url": "https://www.producthunt.com/products/ccdeck",
       "region": "Global",
-      "published": "2026-12-02T20:50:52-08:00",
-      "summary": "<p>\n            Laravel's developer experience meets the power of Go\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/laravel-framework?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1341196?app_id=339\">Link</a>\n          </p>"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Zeniscan",
-      "title_zh": "Zeniscan",
-      "url": "https://www.producthunt.com/products/zeniscan",
-      "region": "Global",
-      "published": "2026-11-27T03:30:36-08:00",
-      "summary": "<p>\n            Accessibility risk scan & AI agent readiness, in 5 minutes\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/zeniscan?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1333246?app_id=339\">Link</a>\n          </p>"
+      "published": "2026-11-30T16:16:28-08:00",
+      "summary": "<p>\n            Credit card comparison sourced directly from provider terms\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/ccdeck?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1337856?app_id=339\">Link</a>\n          </p>"
     },
     {
       "source": "BBC World",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "title_zh": "黄在闭门作证中超过250次表示“我不记得”和“我不知道”",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "title_zh": "美国军方以行刑队枪决的方式处决了胡德堡袭击者",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "published": "Sat, 05 Dec 2026 03:44:06 GMT",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+      "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
     },
     {
       "source": "BBC World",
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "title_zh": "美国驻联合国大使迈克·沃尔兹被任命为白宫新任新闻秘书",
-      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "title_zh": "澳大利亚东部一名冲浪者死于鲨鱼袭击",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "published": "Sat, 05 Dec 2026 05:25:10 GMT",
-      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+      "published": "Sun, 06 Dec 2026 03:04:45 GMT",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
+    },
+    {
+      "source": "BBC World",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "title_zh": "巴基斯坦矿场遭武装分子袭击，8人遇害，其中3人为外国人",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "published": "Sun, 06 Dec 2026 03:21:21 GMT",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+    },
+    {
+      "source": "BBC World",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "title_zh": "从“信号门”到白宫新闻秘书：特朗普的新发言人迈克·沃尔兹是谁？",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "published": "Sat, 05 Dec 2026 10:04:08 GMT",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+    },
+    {
+      "source": "BBC World",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "title_zh": "Luigi Mangione的律师要求判处最高25年有期徒刑",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "published": "Sat, 05 Dec 2026 20:46:13 GMT",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
     },
     {
       "source": "BBC World",
@@ -460,26 +487,35 @@
       "title_zh": "美国战斗机在霍尔木兹海峡坠毁，飞行员获救",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "published": "Sat, 05 Dec 2026 03:57:42 GMT",
+      "published": "Sat, 05 Dec 2026 19:04:15 GMT",
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
     },
     {
       "source": "BBC World",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "title_zh": "前特朗普顾问约翰·博尔顿因不当处理机密材料而被判入狱",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "title_zh": "真主党表示，它正在发起政治运动以捍卫其存在",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "published": "Sat, 05 Dec 2026 03:48:08 GMT",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+      "published": "Sat, 05 Dec 2026 18:55:01 GMT",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
     },
     {
       "source": "BBC World",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "title_zh": "她为前夫及其家人花费了数百万美元，然后他们残忍地杀害了她。",
-      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "title": "Trump renames California forest after film star John Wayne",
+      "title_zh": "特朗普将加州森林更名为电影明星约翰·韦恩的名字",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
       "region": "Global",
-      "published": "Fri, 04 Dec 2026 19:02:19 GMT",
-      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
+      "published": "Sat, 05 Dec 2026 16:59:38 GMT",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
+    },
+    {
+      "source": "BBC World",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "title_zh": "希腊税务网站因网络攻击暂时下线",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "region": "Global",
+      "published": "Sat, 05 Dec 2026 20:16:36 GMT",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
     },
     {
       "source": "BBC World",
@@ -491,225 +527,261 @@
       "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
     },
     {
-      "source": "BBC World",
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "title_zh": "“这不公平”：南非人投票支持变革，但有些人对非洲人国民大会党（ANC）的回归感到不满",
-      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "published": "Sat, 05 Dec 2026 01:42:21 GMT",
-      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
-    },
-    {
-      "source": "BBC World",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "title_zh": "Anthropic投资者警告：人工智能必须受人类控制，否则将面临灭绝风险",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "published": "Sat, 05 Dec 2026 06:57:02 GMT",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
-    },
-    {
-      "source": "BBC World",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "title_zh": "英国和法国表示，俄罗斯声称伯纳姆与马克龙通话是“新低点”",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "published": "Fri, 04 Dec 2026 18:34:47 GMT",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
-    },
-    {
-      "source": "BBC World",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "title_zh": "黄仁勋在华盛顿一周的最大收获",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "region": "Global",
-      "published": "Sat, 05 Dec 2026 02:08:26 GMT",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+      "source": "Folha de S.Paulo",
+      "title": "Governo chama de 'inédita em 40 anos' queda em dados sobre HIV e Aids já registrada em 2019",
+      "title_zh": "政府称2019年艾滋病毒和艾滋病数据下降为“40年来前所未有”",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/governo-chama-de-inedita-em-40-anos-queda-em-dados-sobre-hiv-e-aids-ja-registrada-em-2019.shtml",
+      "region": "Brazil",
+      "published": "06 Dec 2026 04:00:00 -0300",
+      "summary": "Em anúncio feito na terça-feira (1º), o Ministério da <a href=\"https://www1.folha.uol.com.br/folha-topicos/saude/\">Saúde</a> chamou de <a href=\"https://www1.folha.uol.com.br/equilibrioesaude/2026/12/brasil-registra-primeira-queda-de-hiv-aids-e-mortes-em-40-anos-mas-infeccao-cresce-entre-mulheres.shtml\" rel=\"\" target=\"\">inédita em 40 anos</a> a queda de infecções pelo HIV, casos de <a href=\"https://www1.folha.uol.com.br/folha-topicos/aids/\">Aids</a> e mortalidade pela doença de 2024 para 2025.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/governo-chama-de-inedita-em-40-anos-queda-em-dados-sobre-hiv-e-aids-ja-registrada-em-2019.shtml\">Leia mais</a> (12/06/2026 - 04h00)"
     },
     {
       "source": "Folha de S.Paulo",
-      "title": "Quem é Mike Waltz, embaixador na ONU com carreira militar escolhido como porta-voz de Trump",
-      "title_zh": "迈克·沃尔兹是谁？这位有着军旅生涯的联合国大使被选为特朗普的发言人",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/quem-e-mike-waltz-embaixador-na-onu-com-carreira-militar-escolhido-como-porta-voz-de-trump.shtml",
+      "title": "Balneário Camboriú fecha quase 10% da praia para show pago de Shakira no Réveillon",
+      "title_zh": "巴尔内阿里奥·坎博里乌为夏奇拉的新年付费演唱会封锁了近 10% 的海滩",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/balneario-camboriu-fecha-quase-10-da-praia-para-show-pago-de-shakira-no-reveillon.shtml",
       "region": "Brazil",
-      "published": "05 Dec 2026 04:05:00 -0300",
-      "summary": "O presidente dos <a href=\"https://www1.folha.uol.com.br/folha-topicos/estados-unidos/\">Estados Unidos</a>, <a href=\"https://www1.folha.uol.com.br/folha-topicos/donald-trump/\">Donald Trump</a>, anunciou na noite desta sexta-feira (4) que o embaixador americano na <a href=\"https://www1.folha.uol.com.br/folha-topicos/onu/\">ONU</a>, Mike Waltz, 52, será o novo secretário de imprensa da Casa Branca. Ele assume o cargo em 1º de janeiro.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/quem-e-mike-waltz-embaixador-na-onu-com-carreira-militar-escolhido-como-porta-voz-de-trump.shtml\">Leia mais</a> (12/05/2026 - 04h05)"
+      "published": "06 Dec 2026 04:00:00 -0300",
+      "summary": "A Prefeitura de <a href=\"https://www1.folha.uol.com.br/folha-topicos/balneario-camboriu/\">Balneário Camboriú</a> (SC) autorizou o cercamento de quase 10% da Praia Central para a realização de um show privado da cantora <a href=\"https://www1.folha.uol.com.br/folha-topicos/shakira/\">Shakira</a> durante a festa de <a href=\"https://www1.folha.uol.com.br/folha-topicos/reveillon/\">Réveillon</a> na cidade.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/balneario-camboriu-fecha-quase-10-da-praia-para-show-pago-de-shakira-no-reveillon.shtml\">Leia mais</a> (12/06/2026 - 04h00)"
     },
     {
       "source": "Folha de S.Paulo",
-      "title": "Promotoria investiga secretaria do governo Tarcísio por aval em contas suspeitas de sobrepreço",
-      "title_zh": "检察院调查塔尔西西奥政府的秘书处，因其涉嫌批准存在价格虚高嫌疑的账目",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/promotoria-investiga-secretaria-do-governo-tarcisio-por-aval-em-contas-suspeitas-de-sobrepreco.shtml",
+      "title": "O que é a remigração, polêmica proposta de partido de direita radical na Espanha que avança na Europa",
+      "title_zh": "什么是“逆向移民”？这是西班牙极右翼政党提出的一项有争议的提案，目前正在欧洲推进。",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-que-e-a-remigracao-polemica-proposta-de-partido-de-direita-radical-na-espanha-que-avanca-na-europa.shtml",
       "region": "Brazil",
-      "published": "05 Dec 2026 04:04:00 -0300",
-      "summary": "O Ministério Público de São Paulo instaurou um inquérito civil para investigar se houve envolvimento da Secretaria de Esportes do governo <a href=\"https://www1.folha.uol.com.br/folha-topicos/tarcisio-de-freitas/\" rel=\"\" target=\"\">Tarcísio de Freitas</a> (Republicanos) em um possível caso de superfaturamento na <a href=\"https://www1.folha.uol.com.br/poder/2026/07/emendas-de-sp-superam-investimento-em-educacao-e-financiam-entidades-ligadas-a-politicos.shtml\" rel=\"\" target=\"\">aplicação de emendas parlamentares</a> estaduais.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/promotoria-investiga-secretaria-do-governo-tarcisio-por-aval-em-contas-suspeitas-de-sobrepreco.shtml\">Leia mais</a> (12/05/2026 - 04h04)"
+      "published": "06 Dec 2026 04:00:00 -0300",
+      "summary": "\"Facilitar o retorno aos países de origem dos estrangeiros que não contribuem ou vivem de benefícios públicos aos quais os espanhóis não têm acesso.\"\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-que-e-a-remigracao-polemica-proposta-de-partido-de-direita-radical-na-espanha-que-avanca-na-europa.shtml\">Leia mais</a> (12/06/2026 - 04h00)"
     },
     {
       "source": "Folha de S.Paulo",
-      "title": "Sindicatos e associações aprovam regras do fim da 6x1, mas criticam prazo apertado",
-      "title_zh": "工会和协会批准“6x1”工作制废除规则，但对紧迫的截止日期提出批评",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sindicatos-e-associacoes-aprovam-regras-do-fim-da-6x1-mas-criticam-prazo-apertado.shtml",
+      "title": "Palestina Yasmin Zaher se recusa a explorar a guerra no livro 'A Moeda'",
+      "title_zh": "巴勒斯坦作家亚斯敏·扎希尔（Yasmin Zaher）拒绝在小说《硬币》（A Moeda）中探讨战争",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/palestina-yasmin-zaher-se-recusa-a-explorar-a-guerra-no-livro-a-moeda.shtml",
       "region": "Brazil",
-      "published": "05 Dec 2026 04:00:00 -0300",
-      "summary": "Entidades sindicais e representantes patronais avaliaram como um avanço a <a href=\"https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-telemarketing-petroleiro-caminhoneiro-e-mais-9-profissoes-com-o-fim-da-escala-6x1.shtml\" rel=\"\" target=\"\">portaria do Ministério do Trabalho e Emprego que regulamentou jornadas especiais no âmbito do fim da escala 6x1</a>. Apesar da recepção positiva, representantes de setores como telemarketing, aviação e mineração apontam ressalvas sobre prazos, manutenção de benefícios e limites de exposição a riscos.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sindicatos-e-associacoes-aprovam-regras-do-fim-da-6x1-mas-criticam-prazo-apertado.shtml\">Leia mais</a> (12/05/2026 - 04h00)"
+      "published": "06 Dec 2026 04:00:00 -0300",
+      "summary": "Quando era pequena, a protagonista fez uma viagem de carro com os pais pelos desertos da <a href=\"https://www1.folha.uol.com.br/folha-topicos/palestina/\" rel=\"\" target=\"\">Palestina</a>. Distraía-se no banco de trás jogando um <a href=\"https://www1.folha.uol.com.br/mundo/2026/07/bancos-israelenses-ameacam-cortar-lacos-com-instituicoes-palestinas.shtml\" rel=\"\" target=\"\">shekel -a moeda israelense</a>- para o alto. Era prateada e bonitinha, diz. Em certo momento, caiu na sua boca e desapareceu.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/palestina-yasmin-zaher-se-recusa-a-explorar-a-guerra-no-livro-a-moeda.shtml\">Leia mais</a> (12/06/2026 - 04h00)"
     },
     {
       "source": "Folha de S.Paulo",
-      "title": "'Peça para os Homens' aborda violência sexual a partir dos casos reais",
-      "title_zh": "《男人剧》以真实案例为切入点，探讨性暴力问题",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/peca-para-os-homens-aborda-violencia-sexual-a-partir-dos-casos-reais.shtml",
+      "title": "Confira a partir das 11h deste domingo (6) o resultado do concurso 3095 da Mega-Sena",
+      "title_zh": "本周日（6日）上午11点起，敬请关注大彩（Mega-Sena）第3095期开奖结果。",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/confira-a-partir-das-11h-deste-domingo-6-o-resultado-do-concurso-3095-da-mega-sena.shtml",
       "region": "Brazil",
-      "published": "05 Dec 2026 04:00:00 -0300",
-      "summary": "Vazia e fechada temporariamente para manutenção, a piscina do <a href=\"https://www1.folha.uol.com.br/folha-topicos/sesc/\">Sesc</a> Ipiranga, na zona sul de <a href=\"https://www1.folha.uol.com.br/folha-topicos/sao-paulo/\">São Paulo</a>, é o cenário inicial do espetáculo \"Peça para os Homens\", um relato assustador inspirado em crimes sexuais de grande repercussão, como os do caso <a href=\"https://www1.folha.uol.com.br/folha-topicos/jeffrey-epstein/\" rel=\"\" target=\"\">Jeffrey Epstein</a>.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/peca-para-os-homens-aborda-violencia-sexual-a-partir-dos-casos-reais.shtml\">Leia mais</a> (12/05/2026 - 04h00)"
+      "published": "06 Dec 2026 04:00:00 -0300",
+      "summary": "A <a href=\"https://www1.folha.uol.com.br/folha-topicos/caixa-economica-federal/\">Caixa Econômica Federal</a> sorteia, a partir das 11h deste domingo (6), o concurso 3095 da <a href=\"https://www1.folha.uol.com.br/folha-topicos/mega-sena/\">Mega-Sena</a>. A estimativa é que o prêmio principal chegue a R$ 130 milhões.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/confira-a-partir-das-11h-deste-domingo-6-o-resultado-do-concurso-3095-da-mega-sena.shtml\">Leia mais</a> (12/06/2026 - 04h00)"
     },
     {
       "source": "Folha de S.Paulo",
-      "title": "Agência para as migrações da ONU faz 75 anos e vive crise orçamentária no Brasil",
-      "title_zh": "联合国移民机构成立75周年，正面临巴西的预算危机",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/agencia-para-as-migracoes-da-onu-faz-75-anos-e-vive-crise-orcamentaria-no-brasil.shtml",
+      "title": "Empresa de aliado de Alcolumbre lucra com fraude em microcrédito da Caixa",
+      "title_zh": "阿尔科隆布雷的关联公司从巴西联邦储蓄银行的小额贷款欺诈中获利",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/empresa-de-aliado-de-alcolumbre-lucra-com-fraude-em-microcredito-da-caixa.shtml",
       "region": "Brazil",
-      "published": "05 Dec 2026 04:00:00 -0300",
-      "summary": "Criada no pós-Segunda Guerra Mundial, a Organização Internacional para as Migrações (OIM), completa 75 anos de existência neste sábado (5). O histórico trabalho celebrado, porém, vem também com o peso das dificuldades orçamentárias, notadamente importantes no Brasil.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/agencia-para-as-migracoes-da-onu-faz-75-anos-e-vive-crise-orcamentaria-no-brasil.shtml\">Leia mais</a> (12/05/2026 - 04h00)"
+      "published": "06 Dec 2026 04:00:00 -0300",
+      "summary": "A <a href=\"https://www1.folha.uol.com.br/mercado/2024/07/caixa-estuda-contratar-por-mais-de-r-400-milhoes-empresa-ligada-ao-centrao-acusada-de-fraudar-licitacao.shtml\">Cactvs, instituição de pagamentos</a> ligada ao presidente do Senado, <a href=\"https://www1.folha.uol.com.br/folha-topicos/davi-alcolumbre/\">Davi Alcolumbre</a> (União Brasil-AP), lucra milhões de reais com um esquema envolvendo o microcrédito produtivo da <a href=\"https://www1.folha.uol.com.br/folha-topicos/caixa-economica-federal/\">Caixa Econômica Federal</a>.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/empresa-de-aliado-de-alcolumbre-lucra-com-fraude-em-microcredito-da-caixa.shtml\">Leia mais</a> (12/06/2026 - 04h00)"
     },
     {
       "source": "Folha de S.Paulo",
-      "title": "América Latina perde a chance de usar IA para superar armadilha da baixa produtividade, diz Cepal",
-      "title_zh": "拉加经委会表示，拉丁美洲错失了利用人工智能来克服低生产力陷阱的机会",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/america-latina-perde-a-chance-de-usar-ia-para-superar-armadilha-da-baixa-produtividade-diz-cepal.shtml",
+      "title": "Renner se emociona e reforça legado em primeira apresentação sem Rick",
+      "title_zh": "Renner 在没有 Rick 的首次演出中激动不已，并巩固了乐队的传承",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/renner-se-emociona-e-reforca-legado-em-primeira-apresentacao-sem-rick.shtml",
       "region": "Brazil",
-      "published": "05 Dec 2026 04:00:00 -0300",
-      "summary": "Os países da <a href=\"https://www1.folha.uol.com.br/folha-topicos/america-latina/\">América Latina</a> ainda não fazem um uso real e efetivo das tecnologias digitais e da <a href=\"https://www1.folha.uol.com.br/folha-topicos/inteligencia-artificial/\">inteligência artificial</a> para enfrentar as armadilhas da baixa produtividade e da estagnação do crescimento, disse nesta semana o diretor da Cepal (Comissão Econômica para a América Latina e o Caribe), Marco Llinás.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/america-latina-perde-a-chance-de-usar-ia-para-superar-armadilha-da-baixa-produtividade-diz-cepal.shtml\">Leia mais</a> (12/05/2026 - 04h00)"
+      "published": "06 Dec 2026 03:38:00 -0300",
+      "summary": "Quarenta anos depois, o cantor <a href=\"https://www1.folha.uol.com.br/folha-topicos/sertanejo/\">sertanejo</a> Renner precisou recorrer ao público em busca do afago que, por tanto tempo, encontrou ao lado de<a href=\"https://www1.folha.uol.com.br/ilustrada/2026/09/quem-e-rick-da-dupla-rick-e-renner-e-como-ele-ajudou-a-renovar-o-sertanejo-com-letras-bem-humoradas-e-sensuais.shtml\" rel=\"\" target=\"\"> Rick</a>. O artista, que formou a dupla <a href=\"https://www1.folha.uol.com.br/folha-topicos/rick-e-renner/\">Rick e Renner</a> com o parceiro desde 1986, subiu ao palco pela primeira vez após o <a href=\"https://www1.folha.uol.com.br/ilustrada/2026/09/morre-rick-da-dupla-com-renner-aos-59-anos-apos-queda-de-helicoptero.shtml\" rel=\"\" target=\"\">acidente aéreo que matou o companheiro</a> de estrada em setembro, aos 59 anos, em Santa Catarina.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/renner-se-emociona-e-reforca-legado-em-primeira-apresentacao-sem-rick.shtml\">Leia mais</a> (12/06/2026 - 03h38)"
     },
     {
       "source": "Folha de S.Paulo",
-      "title": "Entenda o que é 'safety tax', dinheiro que mulheres gastam com medidas para evitar sofrer violência",
-      "title_zh": "了解什么是“安全税”，即女性为避免遭受暴力侵害而采取措施所花费的钱",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/entenda-o-que-e-safety-tax-dinheiro-que-mulheres-gastam-com-medidas-para-evitar-sofrer-violencia.shtml",
+      "title": "Diretor da CIA confirma laços de Alice Huang com a inteligência chinesa",
+      "title_zh": "中央情报局局长证实艾丽斯·黄（Alice Huang）与中国情报部门的联系",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/diretor-da-cia-confirma-lacos-de-alice-huang-com-a-inteligencia-chinesa.shtml",
       "region": "Brazil",
-      "published": "05 Dec 2026 04:00:00 -0300",
-      "summary": "A advogada Sulamita Cruz, 25, recusou neste ano duas ofertas de emprego que aumentariam seu salário atual. O motivo é que os escritórios ficavam na Vila Olímpia, bairro da zona oeste de <a href=\"https://www1.folha.uol.com.br/folha-topicos/sao-paulo/\">São Paulo</a>, e ela teria que voltar para sua casa em Itaquera, na zona leste, sozinha e no fim da noite.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/entenda-o-que-e-safety-tax-dinheiro-que-mulheres-gastam-com-medidas-para-evitar-sofrer-violencia.shtml\">Leia mais</a> (12/05/2026 - 04h00)"
+      "published": "06 Dec 2026 02:36:00 -0300",
+      "summary": "O diretor da <a href=\"https://www1.folha.uol.com.br/folha-topicos/cia/\">CIA</a>, John Ratcliffe, confirmou, em linhas gerais, os vínculos entre a inteligência chinesa e a empresária do país suspeita de roubar segredos da <a href=\"https://www1.folha.uol.com.br/folha-topicos/nvidia/\">Nvidia</a>. Ele afirmou que é positivo que o caso tenha vindo à tona enquanto os <a href=\"https://www1.folha.uol.com.br/folha-topicos/estados-unidos/\">Estados Unidos</a> ainda estão à frente na corrida pelo desenvolvimento de modelos de <a href=\"https://www1.folha.uol.com.br/folha-topicos/inteligencia-artificial/\">inteligência artificial</a> cada vez mais avançados.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/diretor-da-cia-confirma-lacos-de-alice-huang-com-a-inteligencia-chinesa.shtml\">Leia mais</a> (12/06/2026 - 02h36)"
     },
     {
       "source": "Folha de S.Paulo",
-      "title": "Preço menor e efeitos semelhantes atraem pacientes para canetas emagrecedoras nacionais",
-      "title_zh": "价格更低、效果相似的国产减肥笔吸引了众多患者",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/preco-menor-e-efeitos-semelhantes-atraem-pacientes-para-canetas-emagrecedoras-nacionais.shtml",
+      "title": "Surfista é atacado por tubarão no leste da Austrália; restos mortais são encontrados",
+      "title_zh": "澳大利亚东部一名冲浪者遭鲨鱼袭击；已发现其遗体",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/surfista-e-atacado-por-tubarao-no-leste-da-australia-restos-mortais-sao-encontrados.shtml",
       "region": "Brazil",
-      "published": "05 Dec 2026 04:00:00 -0300",
-      "summary": "A promotora de vendas Elaine Cristina da Silva, 50, já tinha indicação médica para usar <a href=\"https://www1.folha.uol.com.br/equilibrioesaude/2026/11/canetas-emagrecedoras-nao-bastam-para-conter-epidemia-de-obesidade-diz-relatorio-internacional.shtml\" rel=\"\" target=\"\">caneta emagrecedora</a>, mas o preço a impedia de começar o tratamento. Com diabetes tipo 2, sobrepeso e gordura no fígado, ela conta que passou a usar semaglutida há cerca de dois meses, após encontrar uma promoção em farmácia.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/preco-menor-e-efeitos-semelhantes-atraem-pacientes-para-canetas-emagrecedoras-nacionais.shtml\">Leia mais</a> (12/05/2026 - 04h00)"
+      "published": "06 Dec 2026 02:18:00 -0300",
+      "summary": "Um tubarão atacou um surfista neste domingo (6) em uma praia no leste da <a href=\"https://www1.folha.uol.com.br/folha-topicos/australia/\">Austrália</a>. Segundo a polícia, restos mortais foram encontrados durante as buscas pelo jovem desaparecido.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/surfista-e-atacado-por-tubarao-no-leste-da-australia-restos-mortais-sao-encontrados.shtml\">Leia mais</a> (12/06/2026 - 02h18)"
     },
     {
       "source": "Folha de S.Paulo",
-      "title": "Leilão do Master vende livros de arte, moda, carros, relógios de luxo e finanças",
-      "title_zh": "Master 拍卖行拍卖艺术、时尚、汽车、奢侈腕表和金融类书籍",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/leilao-do-master-vende-livros-de-arte-moda-carros-relogios-de-luxo-e-financas.shtml",
+      "title": "Fogo subterrâneo dificulta combate a incêndios na floresta amazônica",
+      "title_zh": "地下火灾给亚马逊雨林的灭火工作带来困难",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/fogo-subterraneo-dificulta-combate-a-incendios-na-floresta-amazonica.shtml",
       "region": "Brazil",
-      "published": "05 Dec 2026 04:00:00 -0300",
-      "summary": "Livros de grife do <a href=\"https://www1.folha.uol.com.br/folha-topicos/banco-master/\">Banco Master</a> e Will Bank vão a leilão na próxima segunda-feira (7), a partir das 9h30. Além das obras decorativas, outros produtos ornamentais, mesas e cadeiras (<a href=\"https://c-level.folha.uol.com.br/financas/2026/11/leilao-do-banco-master-tem-disputa-acirrada-por-cadeiras-de-luxo-veja-os-itens-mais-cobicados.shtml\" rel=\"\" target=\"\">incluindo Herman Miller</a>) farão parte da disputa online.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/leilao-do-master-vende-livros-de-arte-moda-carros-relogios-de-luxo-e-financas.shtml\">Leia mais</a> (12/05/2026 - 04h00)"
-    },
-    {
-      "source": "Folha de S.Paulo",
-      "title": "Veja quem é o homem casado com Alice Huang, empresária que teve caso com CEO da Nvidia",
-      "title_zh": "看看是谁娶了与英伟达首席执行官有染的女企业家黄仁英。",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/veja-quem-e-o-homem-casado-com-alice-huang-empresaria-que-teve-caso-com-ceo-da-nvidia.shtml",
-      "region": "Brazil",
-      "published": "05 Dec 2026 04:00:00 -0300",
-      "summary": "Foi um dos maiores golpes financeiros da <a href=\"https://www1.folha.uol.com.br/folha-topicos/china/\">China</a>.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/veja-quem-e-o-homem-casado-com-alice-huang-empresaria-que-teve-caso-com-ceo-da-nvidia.shtml\">Leia mais</a> (12/05/2026 - 04h00)"
+      "published": "06 Dec 2026 01:27:00 -0300",
+      "summary": "A ocorrência de focos de incêndio em vegetação subterrânea na <a href=\"https://www1.folha.uol.com.br/folha-topicos/floresta-amazonica/\">floresta amazônica</a> é indicada por brigadistas do <a href=\"https://www1.folha.uol.com.br/folha-topicos/ibama/\">Ibama</a> (Instituto Brasileiro do <a href=\"https://www1.folha.uol.com.br/folha-topicos/meio-ambiente/\">Meio Ambiente</a> e dos Recursos Naturais Renováveis) como a principal dificuldade para combater o fogo em áreas na região do entorno de <a href=\"https://www1.folha.uol.com.br/folha-topicos/manaus/\">Manaus</a> (AM), que desde setembro <a href=\"https://www1.folha.uol.com.br/ambiente/2026/11/fumaca-de-queimadas-piora-qualidade-do-ar-no-amazonas-que-mantem-aulas-suspensas.shtml\" rel=\"\" target=\"\">sofre com a fumaça causada pelas queimadas</a>.\n<a href=\"https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/fogo-subterraneo-dificulta-combate-a-incendios-na-floresta-amazonica.shtml\">Leia mais</a> (12/06/2026 - 01h27)"
     },
     {
       "source": "The Rio Times",
-      "title": "Trump Likes Lula but Doubts Brazil’s Vote",
-      "title_zh": "特朗普喜欢卢拉，但对巴西的投票结果存有疑虑",
-      "url": "https://www.riotimesonline.com/the-big-read-brazil-5-december-2026/",
+      "title": "LatAm Expat & Nomad Daily Guide for Sunday, December 6, 2026",
+      "title_zh": "2026年12月6日星期日《拉美侨民和游牧者每日指南》",
+      "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-6-2026/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 06:11:30 +0000",
-      "summary": "<p>Trump says Brazil's election was not fair, and US tariffs on Brazilian sugar and aircraft could hit American buyers after a 14 January hearing.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/the-big-read-brazil-5-december-2026/\">Trump Likes Lula but Doubts Brazil&#8217;s Vote</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 05:40:01 +0000",
+      "summary": "<p>Brazil’s real fell 1.55% to 5.6934 per US$1 on Friday, and four countries close on 8 December. Rates, holidays and the week ahead for expats.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-6-2026/\">LatAm Expat &amp; Nomad Daily Guide for Sunday, December 6, 2026</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
     },
     {
       "source": "The Rio Times",
-      "title": "Left-Wing Party Quits Pretoria Coalition",
-      "title_zh": "左翼党退出比勒陀利亚执政联盟",
-      "url": "https://www.riotimesonline.com/tshwane-eff-quits-coalition-mayoral-committee/",
+      "title": "Latin America Sports Daily for Sunday, December 6, 2026",
+      "title_zh": "《拉丁美洲体育日报》2026年12月6日星期日",
+      "url": "https://www.riotimesonline.com/latin-america-sports-daily-sunday-december-6-2026/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 05:50:14 +0000",
-      "summary": "<p>South Africa’s EFF has left the Tshwane coalition around Pretoria, so the mayor’s alliance falls from 109 seats to 96, short of the 108 needed.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/tshwane-eff-quits-coalition-mayoral-committee/\">Left-Wing Party Quits Pretoria Coalition</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 04:42:08 +0000",
+      "summary": "<p>Latin America sports: Liga MX semifinals, Palmeiras' Libertadores crown, Boca's Sudamericana title and Flamengo's league win.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/latin-america-sports-daily-sunday-december-6-2026/\">Latin America Sports Daily for Sunday, December 6, 2026</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
     },
     {
       "source": "The Rio Times",
-      "title": "LatAm Expat & Nomad Daily Guide for Saturday, December 5, 2026",
-      "title_zh": "2026年12月5日星期六的拉美外籍人士和数字游民每日指南",
-      "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-5-2026/",
+      "title": "São Paulo Daily Brief — Sunday, December 6, 2026",
+      "title_zh": "圣保罗每日简报 — 2026年12月6日（星期日）",
+      "url": "https://www.riotimesonline.com/sao-paulo-daily-brief-for-sunday-december-6-2026/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 05:42:09 +0000",
-      "summary": "<p>Brazil’s real fell 1.55% on Friday to 5.6934 per US$1, and Tuesday 8 December is a holiday in four countries. Rates, holidays and the week ahead for expats.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-5-2026/\">LatAm Expat &amp; Nomad Daily Guide for Saturday, December 5, 2026</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 04:41:56 +0000",
+      "summary": "<p>São Paulo Sunday plan for 6 December: MASP, Japan House and Ibirapuera, with verified hours and prices, plus the metro fare and week ahead.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/sao-paulo-daily-brief-for-sunday-december-6-2026/\">São Paulo Daily Brief — Sunday, December 6, 2026</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
     },
     {
       "source": "The Rio Times",
-      "title": "Colombian Utility to Buy 3 Brazil Grid Firms",
-      "title_zh": "哥伦比亚公用事业公司将收购3家巴西电网公司",
-      "url": "https://www.riotimesonline.com/geb-la-caisse-buy-three-brazil-transmission-companies/",
+      "title": "Rio de Janeiro Daily Brief — Sunday, December 6, 2026",
+      "title_zh": "里约热内卢每日简报 — 2026年12月6日（星期日）",
+      "url": "https://www.riotimesonline.com/rio-de-janeiro-daily-brief-for-sunday-december-6-2026/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 05:34:28 +0000",
-      "summary": "<p>Grupo Energía Bogotá and La Caisse agreed on 4 December 2026 to buy three Brazilian transmission companies, but price and closing date are unknown.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/geb-la-caisse-buy-three-brazil-transmission-companies/\">Colombian Utility to Buy 3 Brazil Grid Firms</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 04:41:45 +0000",
+      "summary": "<p>Rio Sunday guide for 6 December: which museums and gardens are open, with hours and prices in R$, plus the metro fare and a market mood check.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/rio-de-janeiro-daily-brief-for-sunday-december-6-2026/\">Rio de Janeiro Daily Brief — Sunday, December 6, 2026</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
     },
     {
       "source": "The Rio Times",
-      "title": "Terpel Agrees to Buy 21 Éxito Fuel Stations",
-      "title_zh": "Terpel 同意收购 21 家 Éxito 加油站",
-      "url": "https://www.riotimesonline.com/terpel-buys-21-exito-fuel-stations/",
+      "title": "Floods Kill Three in Ecuador’s San Vicente",
+      "title_zh": "厄瓜多尔圣维森特发生洪灾，造成三人死亡",
+      "url": "https://www.riotimesonline.com/ecuador-san-vicente-floods-kill-three/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 05:34:14 +0000",
-      "summary": "<p>Terpel signed a contract on 4 December 2026 to buy the assets of 21 Éxito fuel stations, pending approval from Colombia’s competition authority.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/terpel-buys-21-exito-fuel-stations/\">Terpel Agrees to Buy 21 Éxito Fuel Stations</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 04:38:25 +0000",
+      "summary": "<p>Creeks swollen by heavy rain flooded San Vicente, a Pacific fishing town in Ecuador's Manabí province, leaving a deadly toll and many people missing.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/ecuador-san-vicente-floods-kill-three/\">Floods Kill Three in Ecuador&#8217;s San Vicente</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
     },
     {
       "source": "The Rio Times",
-      "title": "Safaricom Says Old Call Records Are Gone",
-      "title_zh": "Safaricom表示旧通话记录已不复存在",
-      "url": "https://www.riotimesonline.com/safaricom-call-records-gone-mutava-abduction-case/",
+      "title": "Venezuelan Bishop Calls for Free Elections",
+      "title_zh": "委内瑞拉主教呼吁举行自由选举",
+      "url": "https://www.riotimesonline.com/venezuela-bishop-guanare-free-elections-prisoners/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 05:31:11 +0000",
-      "summary": "<p>Safaricom told a Kenyan court it cannot produce call records from before 3 September 2026 in the Mutava abduction case, and officials must return in January.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/safaricom-call-records-gone-mutava-abduction-case/\">Safaricom Says Old Call Records Are Gone</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 04:37:57 +0000",
+      "summary": "<p>Bishop Oswaldo Araque of Guanare used four petitions at Venezuela’s national shrine to ask for free elections and freedom for all political prisoners.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/venezuela-bishop-guanare-free-elections-prisoners/\">Venezuelan Bishop Calls for Free Elections</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
     },
     {
       "source": "The Rio Times",
-      "title": "Nigeria Oil Firm Signs Refinery Deal",
-      "title_zh": "尼日利亚石油公司签署炼油厂协议",
-      "url": "https://www.riotimesonline.com/nigeria-nnpc-refinery-deal-chinese-consortium/",
+      "title": "Cubans Camp Out for Wrecked Ship’s Cargo",
+      "title_zh": "古巴人露营抢夺沉船货物",
+      "url": "https://www.riotimesonline.com/cubans-camp-beach-halima-shipwreck-cargo/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 05:30:33 +0000",
-      "summary": "<p>NNPC signed a collaboration agreement with a Chinese-led consortium on 4 December to restart two refineries. Money, equity split and timing are still open.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/nigeria-nnpc-refinery-deal-chinese-consortium/\">Nigeria Oil Firm Signs Refinery Deal</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 04:37:47 +0000",
+      "summary": "<p>Dozens of Cubans are camping on a beach west of Havana, waiting for goods from the wrecked container ship Halima to wash ashore.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/cubans-camp-beach-halima-shipwreck-cargo/\">Cubans Camp Out for Wrecked Ship’s Cargo</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
     },
     {
       "source": "The Rio Times",
-      "title": "Santander Cuts Two Brazil Health Stocks",
-      "title_zh": "桑坦德银行下调两只巴西医疗股评级",
-      "url": "https://www.riotimesonline.com/santander-brazil-healthcare-stocks-fleury-dasa-rede-dor/",
+      "title": "Peru’s Army Covers Floods and Regional Vote",
+      "title_zh": "秘鲁军队应对洪灾和地区选举",
+      "url": "https://www.riotimesonline.com/peru-army-floods-regional-runoff-vote/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 05:28:47 +0000",
-      "summary": "<p>Santander favours Rede D’Or and Hypera but expects diagnostics chains Fleury and Dasa to lag, as private health-plan growth slows to 0.2% in 2027.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/santander-brazil-healthcare-stocks-fleury-dasa-rede-dor/\">Santander Cuts Two Brazil Health Stocks</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 04:37:34 +0000",
+      "summary": "<p>Rafael Belaúnde says Peru’s Army can fight El Niño floods in the north and guard Sunday’s regional runoff vote in 15 regions at once.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/peru-army-floods-regional-runoff-vote/\">Peru’s Army Covers Floods and Regional Vote</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
     },
     {
       "source": "The Rio Times",
-      "title": "Brazil Oil Producer Brava Output Falls 24%",
-      "title_zh": "巴西石油生产商Brava的产量下降24%",
-      "url": "https://www.riotimesonline.com/brava-energia-november-production-falls-atlanta-field-2026/",
+      "title": "Peru Warns Ica to Prepare for El Niño Floods",
+      "title_zh": "秘鲁警告伊卡省做好应对厄尔尼诺洪灾的准备",
+      "url": "https://www.riotimesonline.com/peru-ica-told-to-prepare-for-el-nino-floods/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 05:28:38 +0000",
-      "summary": "<p>Brava Energia’s November oil and gas output fell about 24% as its Atlanta offshore field stayed shut, and its shares dropped 4.16% on Friday.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/brava-energia-november-production-falls-atlanta-field-2026/\">Brazil Oil Producer Brava Output Falls 24%</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 04:36:58 +0000",
+      "summary": "<p>After heavy rain in Piura, Peru's housing minister told Ica to prepare for the worst and announced works on its river and the Grau bridge.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/peru-ica-told-to-prepare-for-el-nino-floods/\">Peru Warns Ica to Prepare for El Niño Floods</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
     },
     {
       "source": "The Rio Times",
-      "title": "Brazil Drugstore Chain Sets US$29M Payout",
-      "title_zh": "巴西连锁药店支付2900万美元赔款",
-      "url": "https://www.riotimesonline.com/rd-saude-interest-on-equity-us29-million-radl3-2026/",
+      "title": "Peru Shuts Laguna 69 Hike After Landslide",
+      "title_zh": "秘鲁因山体滑坡关闭拉古纳 69 号徒步路线",
+      "url": "https://www.riotimesonline.com/peru-laguna-69-closed-after-landslide/",
       "region": "Brazil",
-      "published": "Sat, 05 Dec 2026 05:28:30 +0000",
-      "summary": "<p>RD Saúde, owner of Brazil's Raia and Drogasil pharmacies, approved a US$29.1 million shareholder payout; holders on the register on 9 December qualify.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/rd-saude-interest-on-equity-us29-million-radl3-2026/\">Brazil Drugstore Chain Sets US$29M Payout</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+      "published": "Sun, 06 Dec 2026 04:35:56 +0000",
+      "summary": "<p>Peru's Huascarán park office has suspended access to Laguna 69 after a mudflow and landslide cut the Llanganuco road, with heavy rain forecast.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/peru-laguna-69-closed-after-landslide/\">Peru Shuts Laguna 69 Hike After Landslide</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>"
+    },
+    {
+      "source": "The Jakarta Post",
+      "title": "Philippines says China fired water cannon at ship in latest row",
+      "title_zh": "菲律宾称中国在最新一轮争端中向其船只发射了水炮",
+      "url": "https://www.thejakartapost.com/world/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row.html",
+      "region": "Indonesia",
+      "published": "Sun, 6 Dec 2026 11:26:30 +0700",
+      "summary": "<p><img src=\"https://img.jakpost.net/c/2025/09/16/2025_09_16_166527_1758000432._medium.jpg\" style=\"text-align: center;\" /></p><p>The confrontation occurred in waters off the northern coast of the Philippines' main island of Luzon, which is near Taiwan, the Philippine Coast Guard (PCG) said in a statement.</p>"
+    },
+    {
+      "source": "The Jakarta Post",
+      "title": "Malaysia seeks high-value digital nomads, but tighter rules raise bar",
+      "title_zh": "马来西亚寻求高价值数字游民，但更严格的规定提高了门槛",
+      "url": "https://www.thejakartapost.com/business/2026/12/06/malaysia-seeks-high-value-digital-nomads-but-tighter-rules-raise-bar.html",
+      "region": "Indonesia",
+      "published": "Sun, 6 Dec 2026 10:30:18 +0700",
+      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/12/06/2026_12_06_182345_1796523264._medium.jpg\" style=\"text-align: center;\" /></p><p>Some digital nomads have been in the spotlight for the wrong reasons in Malaysia and its neighboring countries.</p>"
+    },
+    {
+      "source": "The Jakarta Post",
+      "title": "Manchester United end winless run after protest delays kickoff",
+      "title_zh": "曼联在开球因抗议而延迟后结束了不胜纪录",
+      "url": "https://www.thejakartapost.com/sports/2026/12/06/manchester-united-end-winless-run-after-protest-delays-kickoff.html",
+      "region": "Indonesia",
+      "published": "Sun, 6 Dec 2026 10:18:18 +0700",
+      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/12/06/2026_12_06_182347_1796526637._medium.jpg\" style=\"text-align: center;\" /></p><p>United supporters clad all in black descended on the Carrington training base just before midday on Saturday to block the team coach's exit in protest at their miserable season.</p>"
+    },
+    {
+      "source": "The Jakarta Post",
+      "title": "Eight civilians killed in Pakistan mine attack, including three foreigners",
+      "title_zh": "巴基斯坦发生地雷袭击事件，造成八名平民死亡，其中包括三名外国人",
+      "url": "https://www.thejakartapost.com/world/2026/12/06/eight-civilians-killed-in-pakistan-mine-attack-including-three-foreigners.html",
+      "region": "Indonesia",
+      "published": "Sun, 6 Dec 2026 10:04:45 +0700",
+      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/12/06/2026_12_06_182346_1796526066._medium.jpg\" style=\"text-align: center;\" /></p><p>The latest attack in Pakistan's Balochistan province, claimed by an ethnic separatist group, could strike a blow to government attempts—backed by the powerful military—to draw international investment in the country's under-developed mining sector.</p>"
+    },
+    {
+      "source": "The Jakarta Post",
+      "title": "Thailand retains major carmakers as EV local content rises to 55%: PM",
+      "title_zh": "泰国总理：随着电动汽车的本地含量升至55%，泰国将留住主要汽车制造商",
+      "url": "https://www.thejakartapost.com/business/2026/12/06/thailand-retains-major-carmakers-as-ev-local-content-rises-to-55-pm.html",
+      "region": "Indonesia",
+      "published": "Sun, 6 Dec 2026 08:25:54 +0700",
+      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/12/06/2026_12_06_182344_1796520215._medium.jpg\" style=\"text-align: center;\" /></p><p>Prime Minister Anutin Charnvirakul cited nearly US$3 billion in investment from Ford, saying the automaker had acquired another large factory.</p>"
+    },
+    {
+      "source": "The Jakarta Post",
+      "title": "AGO to bring free meals graft suspects to trial",
+      "title_zh": "总检察署将涉嫌受贿免费餐的嫌疑人绳之以法",
+      "url": "https://www.thejakartapost.com/indonesia/2026/12/06/ago-to-bring-free-meals-graft-suspects-to-trial.html",
+      "region": "Indonesia",
+      "published": "Sun, 6 Dec 2026 06:08:29 +0700",
+      "summary": "<p><img src=\"https://img.jakpost.net/c/2025/11/13/2025_11_13_168935_1763030062._medium.jpg\" style=\"text-align: center;\" /></p><p>The six suspects have been transferred, along with evidence, to prosecutors at the Central Jakarta District Prosecutor’s Office in September.</p>"
+    },
+    {
+      "source": "The Jakarta Post",
+      "title": "House, govt to allow alternative death penalty methods in executions bill",
+      "title_zh": "众议院和政府将在死刑法案中允许采用替代死刑方法",
+      "url": "https://www.thejakartapost.com/indonesia/2026/12/05/house-govt-to-allow-alternative-death-penalty-methods-in-executions-bill.html",
+      "region": "Indonesia",
+      "published": "Sat, 5 Dec 2026 18:31:18 +0700",
+      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/10/03/2026_10_03_180318_1791006832._medium.jpg\" style=\"text-align: center;\" /></p><p>The provision was intended to accommodate alternative methods if future research identified options considered more humane than firing squads.</p>"
+    },
+    {
+      "source": "The Jakarta Post",
+      "title": "Jokowi denies involvement in wiretapping, treason scandal",
+      "title_zh": "佐科维否认参与窃听、叛国丑闻",
+      "url": "https://www.thejakartapost.com/indonesia/2026/12/05/jokowi-denies-involvement-in-wiretapping-treason-scandal.html",
+      "region": "Indonesia",
+      "published": "Sat, 5 Dec 2026 16:24:49 +0700",
+      "summary": "<p><img src=\"https://img.jakpost.net/c/2025/06/23/2025_06_23_163871_1750685275._medium.jpg\" style=\"text-align: center;\" /></p><p>In a four-minute video uploaded to his social media accounts on Friday evening, Jokowi said he had only learned of the alleged plots through media reports, addressing widespread speculation about his role in the operation.</p>"
     },
     {
       "source": "The Jakarta Post",
       "title": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen",
-      "title_zh": "随着对科技行业的疑虑加深，比特币暴跌10%，跌破5万美元",
+      "title_zh": "随着对科技股的疑虑加深，比特币暴跌10%，跌破5万美元",
       "url": "https://www.thejakartapost.com/business/2026/12/05/bitcoin-slumps-10-to-fall-below-50000-as-tech-doubts-deepen.html",
       "region": "Indonesia",
       "published": "Sat, 5 Dec 2026 13:00:34 +0700",
@@ -718,263 +790,191 @@
     {
       "source": "The Jakarta Post",
       "title": "GAM flag raised lawfully for the first time during 50th anniversary celebrations",
-      "title_zh": "在50周年庆祝活动期间，GAM旗帜首次依法升起",
+      "title_zh": "在50周年庆祝活动期间，GAM旗帜首次合法升起",
       "url": "https://www.thejakartapost.com/indonesia/2026/12/05/gam-flag-raised-lawfully-for-the-first-time-during-50th-anniversary-celebrations.html",
       "region": "Indonesia",
       "published": "Sat, 5 Dec 2026 12:01:31 +0700",
       "summary": "<p><img src=\"https://img.jakpost.net/c/2026/12/04/2026_12_04_182304_1796366682._medium.jpg\" style=\"text-align: center;\" /></p><p>The Free Aceh Movement (GAM) star-and-crescent flag was raised lower than the national Red-and-White flag, after the central government allowed its raising.</p>"
     },
     {
-      "source": "The Jakarta Post",
-      "title": "SK Hynix drops plans for $45b chip factory in New York",
-      "title_zh": "SK海力士放弃在纽约投资450亿美元建芯片厂的计划",
-      "url": "https://www.thejakartapost.com/business/2026/12/05/sk-hynix-drops-plans-for-45b-chip-factory-in-new-york.html",
-      "region": "Indonesia",
-      "published": "Sat, 5 Dec 2026 11:00:04 +0700",
-      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/10/23/2026_10_23_180919_1792737871._medium.jpg\" style=\"text-align: center;\" /></p><p>SK Hynix was seeking licensing from the US Department of Commerce to export US chipmaking equipment to its facility in Dalian, China, aiming to increase production there in order to stay competitive and generate revenue to build in the US.</p>"
-    },
-    {
-      "source": "The Jakarta Post",
-      "title": "Mob torches police station in West Kalimantan after gold-smuggling arrests",
-      "title_zh": "西加里曼丹省多名金矿走私者被捕后，暴徒焚烧警察局",
-      "url": "https://www.thejakartapost.com/indonesia/2026/12/05/mob-torches-police-station-in-west-kalimantan-after-gold-smuggling-arrests.html",
-      "region": "Indonesia",
-      "published": "Sat, 5 Dec 2026 10:32:38 +0700",
-      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/12/04/2026_12_04_182322_1796385450._medium.jpg\" style=\"text-align: center;\" /></p><p>West Kalimantan Police spokesman Comr. Bambang Suharyono said the mob arrived at the police station at around 6 p.m. on Thursday demanding the release of the three arrested suspects.</p>"
-    },
-    {
-      "source": "The Jakarta Post",
-      "title": "House seeks to strengthen Child Protection Law",
-      "title_zh": "众议院寻求加强《儿童保护法》",
-      "url": "https://www.thejakartapost.com/indonesia/2026/12/05/house-seeks-to-strengthen-child-protection-law.html",
-      "region": "Indonesia",
-      "published": "Sat, 5 Dec 2026 10:12:34 +0700",
-      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/12/04/2026_12_04_182316_1796379471._medium.jpg\" style=\"text-align: center;\" /></p><p>Throughout their work meetings over the week, lawmakers proposed strengthening provisions on parental responsibilities, including legal consequences for those who fail to provide adequate care.</p>"
-    },
-    {
-      "source": "The Jakarta Post",
-      "title": "Singapore unlikely to import Indonesian electricity at 27-cent price tag",
-      "title_zh": "新加坡不太可能以27美分的价格进口印尼电力",
-      "url": "https://www.thejakartapost.com/business/2026/12/05/singapore-unlikely-to-import-indonesian-electricity-at-27-cent-price-tag.html",
-      "region": "Indonesia",
-      "published": "Sat, 5 Dec 2026 09:20:06 +0700",
-      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/07/06/2026_07_06_177321_1783332145._medium.jpg\" style=\"text-align: center;\" /></p><p>A spokesperson for Singapore’s Ministry of Trade and Industry (MTI) said the city-state operates a liberalized electricity market, where prices are determined on a willing-buyer, willing-seller basis rather than set by the government.</p>"
-    },
-    {
-      "source": "The Jakarta Post",
-      "title": "Four arrested in Southwest Sumba over attempted bride kidnapping",
-      "title_zh": "西南松巴4人因企图绑架新娘被捕",
-      "url": "https://www.thejakartapost.com/indonesia/2026/12/05/four-arrested-in-southwest-sumba-over-attempted-bride-kidnapping.html",
-      "region": "Indonesia",
-      "published": "Sat, 5 Dec 2026 07:59:30 +0700",
-      "summary": "<p><img src=\"https://img.jakpost.net/c/2019/04/17/2019_04_17_70277_1555492581._medium.jpg\" style=\"text-align: center;\" /></p><p>Indonesia criminalized forced marriage under the 2022 Sexual Violence Crimes Law, which carries a maximum penalty of nine years in prison. However, kawin tangkap persists, sustained in part by deeply rooted customs and victims' and their families' reluctance to report cases to the police.</p>"
-    },
-    {
-      "source": "The Jakarta Post",
-      "title": "Papuan leaders press Prabowo for dialogue after deadly unrest",
-      "title_zh": "巴布亚领导人敦促普拉博沃在致命骚乱后进行对话",
-      "url": "https://www.thejakartapost.com/indonesia/2026/12/05/papuan-leaders-press-prabowo-for-talks-amid-deadly-unrest.html",
-      "region": "Indonesia",
-      "published": "Sat, 5 Dec 2026 07:15:06 +0700",
-      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/12/03/2026_12_03_182263_1796268322._medium.jpg\" style=\"text-align: center;\" /></p><p>A coalition of Papuan civil society groups has called on President Prabowo Subianto to open direct talks with Papuan leaders to address longstanding grievances over racism and discrimination, as deadly unrest spreads across the region, leaving 64 people dead and thousands displaced.</p>"
-    },
-    {
-      "source": "The Jakarta Post",
-      "title": "Analysis: Who will cure Indonesia’s ailing health insurer?",
-      "title_zh": "分析：谁将拯救印尼病入膏肓的健康保险公司？",
-      "url": "https://www.thejakartapost.com/opinion/2026/12/05/analysis-who-will-cure-indonesias-ailing-health-insurer.html",
-      "region": "Indonesia",
-      "published": "Sat, 5 Dec 2026 07:00:01 +0700",
-      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/12/04/2026_12_04_182313_1796376633._medium.jpg\" style=\"text-align: center;\" /></p><p>Indonesia’s national health insurance system is struggling to stay financially afloat. While it helps millions of Indonesians recover from illness, the institution itself needs treatment. It took only a few weeks for BPJS Kesehatan to exhaust half of the government’s Rp 20 trillion (US$1.1 billion) financial injection, with the funds used entirely to settle healthcare claims. The symptoms are clear, but the underlying problems remain untreated. With public access to health care at stake, can BPJS Kesehatan be cured, or will it remain on fiscal life support?</p>"
-    },
-    {
-      "source": "The Jakarta Post",
-      "title": "State takeover of private concessions raises legal, transition concerns",
-      "title_zh": "国家接管私人特许经营权引发法律和过渡方面的担忧",
-      "url": "https://www.thejakartapost.com/business/2026/12/05/state-takeover-of-private-concessions-raises-legal-transition-concerns.html",
-      "region": "Indonesia",
-      "published": "Sat, 5 Dec 2026 06:30:35 +0700",
-      "summary": "<p><img src=\"https://img.jakpost.net/c/2026/11/15/2026_11_15_181560_1794746061._medium.jpg\" style=\"text-align: center;\" /></p><p>Experts warn that the forest task force’s crackdown on concession violations hinges on the Forestry Ministry’s legal authority, due process and solid factual evidence.</p>"
+      "source": "Times of India - Top Stories",
+      "title": "'What wrong have I done?': Ex-UP minister breaks down before BJP chief over party neglect",
+      "title_zh": "“我做错了什么？：前北方邦部长在印度人民党主席面前痛哭，抱怨党内忽视",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/what-wrong-have-i-done-ex-up-minister-swati-singh-breaks-down-before-bjp-chief-nitin-nabin-in-lucknow/articleshow/136494174.cms",
+      "region": "India",
+      "published": "Sun, 06 Dec 2026 11:20:24 +0530",
+      "summary": "In an emotional encounter with BJP national president Nitin Nabin in Lucknow, former minister Swati Singh broke down, voicing her anguish over feeling marginalized and humiliated after not receiving a ticket for the 2022 Assembly elections. She expressed concern over her diminishing political influence, particularly in her previous stronghold of Sarojini Nagar. Adding to her distress were insinuations from fellow party members about her potential interest in the Samajwadi Party."
     },
     {
       "source": "Times of India - Top Stories",
-      "title": "Woman, husband suffocate boyfriend in blue drum, use children to move body",
-      "title_zh": "女子与丈夫将男友闷死在蓝色桶中，并利用孩子搬运尸体",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/man-wife-suffocate-her-bf-in-blue-drum-in-bhiwandi-held/articleshow/136460097.cms",
+      "title": "Babri replica to be registered under new name: Humayun Kabir after consulting CM Suvendu",
+      "title_zh": "在征求 Suvendu 首席部长的意见后，巴布里清真寺的仿制品将以新名称“Humayun Kabir”注册。",
+      "url": "https://timesofindia.indiatimes.com/india/babri-masjid-replica-to-be-registered-under-new-name-humayun-kabir-after-consulting-cm-suvendu/articleshow/136495001.cms",
       "region": "India",
-      "published": "Fri, 04 Dec 2026 22:28:00 +0530",
-      "summary": "Two individuals from Bhiwandi were arrested after allegedly murdering the woman's boyfriend in late November. They reportedly rented a house to orchestrate the crime, where the boyfriend was suffocated inside a blue plastic drum. The husband disposed of the body by placing it in a sack and dumping it near a pipeline. Their son and a neighbor's child were accompanying him at the time of disposal."
+      "published": "Sun, 06 Dec 2026 12:26:04 +0530",
+      "summary": "Humayun Kabir announced plans for a mosque in West Bengal's Murshidabad district during a commemorative event. The mosque, while intended to be a replica of the Babri Masjid, will be registered officially under a different name. Heavy police presence was noted during the gathering, coinciding with the anniversary of the Babri Masjid demolition. The project includes additional facilities like a school and hospital to benefit the community."
     },
     {
       "source": "Times of India - Top Stories",
-      "title": "Foreign nationals abducted as separatist militants storm Pak's Balochistan mining site",
-      "title_zh": "巴基斯坦俾路支省矿场遭分离主义武装分子袭击，多名外籍人士被绑架",
-      "url": "https://timesofindia.indiatimes.com/world/pakistan/militants-attack-barrick-minings-reko-diq-project-in-pakistans-balochistan-take-foreign-nationals-hostage/articleshow/136467973.cms",
+      "title": "Maharashtra CM Fadnavis meets Sharad Pawar amid NCP (SP) joining Mahayuti buzz",
+      "title_zh": "在传出消息称民族大会党（NCP）将加入马哈尤蒂联盟（Mahayuti）之际，马哈拉施特拉邦首席部长法德纳维斯（Fadnavis）与沙拉德·帕瓦尔（Sharad Pawar）会面",
+      "url": "https://timesofindia.indiatimes.com/india/maharashtra-cm-fadnavis-meets-sharad-pawar-amid-ncp-sp-joining-mahayuti-buzz/articleshow/136494560.cms",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 04:09:45 +0530",
-      "summary": "Militants targeted a camp at Barrick Mining's Reko Diq project in Pakistan's Balochistan province. Several individuals, including foreign nationals, were taken hostage during the attack. Pakistani security forces have initiated an operation to secure the release of the hostages. Barrick Mining confirmed the incident and is working with local authorities to address the situation."
-    },
-    {
-      "source": "Times of India - Top Stories",
-      "title": "Expanded Parliament: Govt picks 54-acre land for additional housing for MPs",
-      "title_zh": "议会扩建：政府选定54英亩土地，为议员增建住房",
-      "url": "https://timesofindia.indiatimes.com/india/expanded-parliament-govt-picks-54-acre-land-for-additional-housing-for-mps-site-near-baba-kharak-singh-marg/articleshow/136469232.cms",
-      "region": "India",
-      "published": "Sat, 05 Dec 2026 08:09:19 +0530",
+      "published": "Sun, 06 Dec 2026 11:40:32 +0530",
       "summary": ""
     },
     {
       "source": "Times of India - Top Stories",
-      "title": "'They needed to remove Iyer': Karthik reveals reason behind vice-captaincy snub",
-      "title_zh": "“他们需要撤掉艾耶尔”：卡蒂克揭示副队长被弃用的原因",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/they-needed-to-remove-shreyas-iyer-dinesh-karthik-reveals-reason-behind-vice-captaincy-snub/articleshow/136473264.cms",
+      "title": "Khawaja reveals Lyon kissing 'unknown girl' left teammates feeling 'betrayed'",
+      "title_zh": "哈瓦加透露，里昂亲吻“陌生女孩”让队友感到“被背叛”",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/i-knew-what-was-going-on-usman-khawaja-reveals-nathan-lyon-kissing-an-unknown-girl-during-ashes-left-australian-teammates-feeling-betrayed/articleshow/136493618.cms",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 12:11:09 +0530",
-      "summary": "The Indian ODI team has seen a leadership change, with Shreyas Iyer losing his vice-captaincy to KL Rahul. Dinesh Karthik hinted that this shift might create an opportunity for Ishan Kishan to join the batting lineup at number four, praising Iyer’s impactful role in the 2023 Men's ODI World Cup. Additionally, Sanju Samson's recent performance issues have led to Vaibhav Sooryavanshi's inclusion in the T20I team."
+      "published": "Sun, 06 Dec 2026 10:51:37 +0530",
+      "summary": "In his autobiography Sabr, he recalled an incident involving Lyon during the 2017-18 Ashes series, when the off-spinner was caught kissing with Emma McCarthy, whom he later married, while still in a long-term relationship with Melissa Waring."
     },
     {
       "source": "Times of India - Top Stories",
-      "title": "Rats, cockroaches, worms: FDA shuts restaurants of Karan Johar, Malaika Arora",
-      "title_zh": "老鼠、蟑螂、蠕虫：美国食品药品监督管理局（FDA）勒令卡伦·乔哈尔（Karan Johar）和玛莱卡·亚罗拉（Malaika Arora）的餐厅停业",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/rats-cockroaches-worms-fda-action-against-karan-johars-neuma-malaika-aroras-scarlett-house-fssai-licences-suspended/articleshow/136470509.cms",
+      "title": "SpiceJet posts Rs 705 crore loss in March quarter; auditor flags survival concerns",
+      "title_zh": "SpiceJet在3月季度录得70.5亿卢比的亏损；审计师提出对公司生存的担忧",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/turbulence-for-spicejet-airline-posts-rs-705-crore-march-quarter-loss-auditor-flags-survival-concerns/articleshow/136494957.cms",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 09:43:18 +0530",
-      "summary": "Maharashtra FDA has suspended the FSSAI licences of two Mumbai restaurants, Neuma, founded by filmmaker Karan Johar, and Scarlett House, associated with Malaika Arora, over serious food safety violations. Inspections revealed rat and cockroach infestation, larvae in drains, unhygienic conditions, reused cooking oil and sanitation lapses, raising public health concerns."
+      "published": "Sun, 06 Dec 2026 12:21:42 +0530",
+      "summary": "In FY26, SpiceJet has incurred a staggering standalone annual loss of Rs 1,842.76 crore, prompting serious concerns for its future viability. This deepening deficit stems from a combination of operational challenges, such as grounded aircraft, skyrocketing fuel costs, and a notable drop in operational revenue over the March quarter compared to the previous year. Flight operations have faced considerable interruptions, leading the airline to suspend scheduled flights."
     },
     {
       "source": "Times of India - Top Stories",
-      "title": "OpenAI tells employees to resist distractions as it prepares for IPO",
-      "title_zh": "OpenAI在为IPO做准备之际，要求员工抵制分心行为",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-openai-gears-up-for-ipo-filing-the-company-in-memo-to-employees-make-sure-you-resist-any-/articleshow/136473229.cms",
+      "title": "How a student is having a 'good time' on LinkedIn amid Jensen Huang’s affair news",
+      "title_zh": "在传出黄仁勋婚外情新闻之际，一名学生如何在LinkedIn上“乐在其中”",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/ever-since-jensen-huang-admitted-having-affair-with-alice-huang-a-student-living-miles-away-has-been-having-good-time-on-linkedin-as-he-shares-same-/articleshow/136493027.cms",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 12:15:36 +0530",
-      "summary": "OpenAI is preparing for its initial public offering while emphasizing revenue generation and operational discipline. President Greg Brockman outlined the need to maintain focus amidst increasing scrutiny as a public company. The company is shifting its main performance metric to revenue instead of user numbers to enhance profitability. OpenAI plans to continue offering free tiers while prioritizing subscriptions and advertising for monetization."
+      "published": "Sun, 06 Dec 2026 09:51:20 +0530",
+      "summary": "Jensen Huang, a 24-year-old student in Singapore, gained significant attention on LinkedIn after an affair scandal. He humorously addressed the allegations involving the Nvidia CEO who shares his name. His witty posts received millions of views and thousands of connections as he aimed to entertain. The student remains unbothered about potential job implications, prioritizing a fun work environment."
     },
     {
       "source": "Times of India - Top Stories",
-      "title": "‘I made the first move’: What Jensen Huang told lawmakers about affair with Alice Huang",
-      "title_zh": "“是我先主动的”：黄仁勋向议员透露了他与黄仁勋夫人艾丽丝的不伦关系",
-      "url": "https://timesofindia.indiatimes.com/world/us/i-made-the-first-move-what-jensen-huang-told-lawmakers-about-affair-with-alice-huang/articleshow/136470679.cms",
+      "title": "A little truth, a lot of slop: The messy business of facts &amp; fiction",
+      "title_zh": "一点真相，大量胡言乱语：事实与虚构的混乱交织",
+      "url": "https://timesofindia.indiatimes.com/science/a-little-truth-a-lot-of-slop-the-messy-business-of-facts-fiction/articleshow/136492601.cms",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 09:55:07 +0530",
+      "published": "Sun, 06 Dec 2026 09:10:30 +0530",
       "summary": ""
     },
     {
       "source": "Times of India - Top Stories",
-      "title": "Indian-origin IIT Kharagpur engineer Siddartha Khastgir wins top UK honour",
-      "title_zh": "印度裔的印度理工学院卡拉格普尔分校工程师Siddartha Khastgir荣获英国最高荣誉",
-      "url": "https://timesofindia.indiatimes.com/world/uk/indian-origin-engineer-siddartha-khastgir-who-studied-at-iit-kharagpur-and-went-on-to-help-develop-safety-standards-for-self-driving-vehicles-in-the-uk-has-received-the-highest-annual-honour-from-the-institution-of-mechanical-engineers/articleshow/136472754.cms",
+      "title": "Chhattisgarh widow denied accident cover; Niva Bupa ordered to pay Rs 3.25 lakh",
+      "title_zh": "恰蒂斯加尔邦寡妇被拒赔意外险；Niva Bupa 被勒令赔付 32.5 万卢比",
+      "url": "https://timesofindia.indiatimes.com/city/raipur/chhattisgarh-woman-denied-accident-insurance-after-husbands-death-consumer-commission-orders-niva-bupa-to-pay-rs-3-25-lakh-20-hospital-expenses-and-rs-30000-compensation/articleshow/136494095.cms",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 12:10:00 +0530",
-      "summary": "Professor Siddartha Khastgir, an accomplished engineer of Indian descent, has been awarded the prestigious James Clayton Prize for his exceptional work in establishing safety standards for self-driving vehicles. His influence spans globally, shaping policies and regulations for autonomous transport technologies. Leading research at WMG, University of Warwick, he focuses on promoting safe autonomy across various transport sectors, marking a notable achievement and reinforcing the engineering community's responsibilities."
+      "published": "Sun, 06 Dec 2026 11:34:34 +0530",
+      "summary": "A widow received a favorable ruling from the District Consumer Disputes Redressal Commission concerning her late husband's insurance and loan. The Commission found that Bajaj Finance and Niva Bupa had deficiencies in their service. The widow was awarded Rs 3.25 lakh for the accident cover and reimbursement of hospital expenses. Furthermore, Bajaj Finance was ordered to refund charges imposed on her husband's loan account."
     },
     {
       "source": "Times of India - Top Stories",
-      "title": "Suspended AAP MP Malvinder Kang gets Y+ security amid delimitation cross-voting row",
-      "title_zh": "在选区重划交叉投票争议中，被停职的AAP议员Malvinder Kang获得Y+级安保",
-      "url": "https://timesofindia.indiatimes.com/india/suspended-aap-mp-malvinder-kang-gets-y-security-cover-amid-delimitation-cross-voting-row/articleshow/136473165.cms",
+      "title": "'Apologise or resign': Javed Akhtar's blunt message to Gambhir over Gavaskar row",
+      "title_zh": "“道歉或辞职”：贾韦德·阿赫塔尔就加瓦斯卡尔争议事件向甘比尔发出的直言不讳的信息",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/apologise-or-resign-javed-akhtars-blunt-message-to-gautam-gambhir-over-sunil-gavaskar-row/articleshow/136493364.cms",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 12:08:54 +0530",
-      "summary": "Suspended Aam Aadmi Party MP Malvinder Singh Kang will receive Y+ security protection after his controversial vote. Kang voted in favor of the delimitation bills against the party's directive, leading to his suspension. The AAP has initiated proceedings to seek his disqualification from the Lok Sabha based on his actions. AAP leaders submitted a petition to the Lok Sabha Speaker for this purpose on Friday."
+      "published": "Sun, 06 Dec 2026 10:19:35 +0530",
+      "summary": "Javed Akhtar has taken a strong stance in favor of Sunil Gavaskar during the ongoing debate triggered by Gautam Gambhir's remarks about past cricketers. Akhtar praised Gavaskar's impact and leadership in cricket history. With backlash mounting against Gambhir's views, particularly from ex-players who have chosen to remain quiet, Akhtar insists Gambhir must either apologize or step down from his position of authority."
     },
     {
       "source": "Times of India - Top Stories",
-      "title": "'Hit below the belt': Kapil Dev 'deeply pained' by Gautam Gambhir's remarks",
-      "title_zh": "“下三路攻击”：卡皮尔·德夫对高塔姆·甘比尔的言论“深感痛心”",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/hit-below-the-belt-kapil-dev-deeply-pained-by-gautam-gambhirs-remarks/articleshow/136471498.cms",
+      "title": "TOISA celebrates sporting excellence beyond medals, says Prasad Sanyal",
+      "title_zh": "Prasad Sanyal 表示，TOISA 旨在表彰超越奖牌的体育卓越表现",
+      "url": "https://timesofindia.indiatimes.com/sports/toisa/toisa-celebrates-sporting-excellence-beyond-medals-says-group-business-head-prasad-sanyal/articleshow/136494559.cms",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 10:50:12 +0530",
-      "summary": "Kapil Dev has voiced his concerns over Gautam Gambhir's recent remarks targeting past players and commentators, notably including critiques aimed at Sunil Gavaskar, Ravi Shastri, and Harsha Bhogle. In a press conference, Gambhir called into question the significance of outsiders' views on selection choices. Kapil urged Gambhir to embrace constructive criticism and stressed the importance of maintaining respectful dialogue for the integrity of Indian cricket."
+      "published": "Sun, 06 Dec 2026 12:00:59 +0530",
+      "summary": "Prasad Sanyal, Group Business Head, Times Internet, welcomed Uttarakhand Chief Minister Pushkar Singh Dhami, sporting legends, athletes, coaches and administrators to the ninth edition of the Times of India Sports Awards (TOISA) 2026 in Dehradun on Sunday, saying the awards celebrate not just sporting achievements but the entire ecosystem that makes excellence possible."
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "Telangana Man Kills Brother Over 4 Acres Land, Then Files Missing Complaint",
-      "title_zh": "特伦甘纳邦男子因4英亩土地杀害兄弟，随后报案称其失踪",
-      "url": "https://www.ndtv.com/telangana-news/telangana-man-kills-brother-over-4-acres-land-then-files-missing-complaint-12420892#publisher=newsstand",
+      "title": "After Rohit Pawar's Jibe, Sharad Pawar's NCP Invited To Opposition Meet",
+      "title_zh": "在罗希特·帕瓦尔（Rohit Pawar）的嘲讽之后，夏拉德·帕瓦尔（Sharad Pawar）的民族大会党（NCP）受邀参加反对派会议",
+      "url": "https://www.ndtv.com/india-news/after-rohit-pawars-jibe-sharad-pawars-ncp-invited-to-opposition-meet-12424290#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 12:28:38 +0530",
-      "summary": "The victim, identified as Bhupal, was allegedly killed by his elder brother Jaipal"
+      "published": "Sun, 06 Dec 2026 11:47:44 +0530",
+      "summary": "Rohit Pawar and Sharad Pawar of the NCP(SP)"
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "Stronger Border Security, Drug-Free India: Amit Shah Opens 61st Police Chiefs' Conference In Andhra",
-      "title_zh": "加强边境安全，建设无毒品印度：阿米特·沙阿在安得拉邦主持召开第61届警察局长会议",
-      "url": "https://www.ndtv.com/india-news/stronger-border-security-drug-free-india-amit-shah-opens-61st-police-chiefs-conference-in-andhra-12420851#publisher=newsstand",
+      "title": "Ex-US Major Nidal Hasan, Who Killed 13 Soldiers, Executed At Same Spot",
+      "title_zh": "曾杀害13名士兵的前美国陆军少校尼达尔·哈桑在同一地点被处决",
+      "url": "https://www.ndtv.com/world-news/nidal-hasan-who-killed-13-us-soldiers-at-fort-hood-executed-by-firing-squad-at-same-spot-ww2-1961-12423637#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 12:20:22 +0530",
-      "summary": "Amit Shah urged participants to focus on implementing the Quadrangular Security Grid in border areas."
+      "published": "Sun, 06 Dec 2026 11:22:30 +0530",
+      "summary": "A doctor pronounced Hasan dead at 1:17 pm, about two minutes after he was shot."
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "Over 52 Lakh New Voter Applications Received In Uttar Pradesh In 17 Days",
-      "title_zh": "北方邦在 17 天内收到超过 52 万份新选民申请",
-      "url": "https://www.ndtv.com/india-news/over-52-lakh-new-voter-applications-received-uttar-pradesh-in-17-days-special-summary-revision-12419547#publisher=newsstand",
+      "title": "Rahul Gandhi Attends YS Sharmila's Daughter's Wedding, Gives 'Sister' Message",
+      "title_zh": "Rahul Gandhi出席YS Sharmila女儿的婚礼，并送上“姐妹”祝福",
+      "url": "https://www.ndtv.com/india-news/youre-like-sister-rahul-gandhi-to-ys-sharmila-amid-fight-with-jagan-reddy-ysr-congress-12424083#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 12:19:28 +0530",
-      "summary": "A sufficient number of Forms 6, 7 and 8 will also be available at the polling stations"
+      "published": "Sun, 06 Dec 2026 11:15:39 +0530",
+      "summary": "The interaction comes against the backdrop of YSR's close association with the Congress leadership"
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "Opinion: Opinion | Vijay's 'Mona Lisa' Act: His Curious, Loud Silence On The Delimitation Saga",
-      "title_zh": "观点：观点 | Vijay 的“蒙娜丽莎”表演：他对划界传奇的奇怪、高调沉默",
-      "url": "https://www.ndtv.com/opinion/vijays-mona-lisa-act-inside-his-curious-loud-silence-on-the-delimitation-saga-12420792#publisher=newsstand",
+      "title": "AI Helping Hackers Automate Attacks On US Targets, Warns FBI",
+      "title_zh": "FBI警告：人工智能正帮助黑客对美国目标实施自动化攻击",
+      "url": "https://www.ndtv.com/world-news/ai-helping-hackers-automate-attacks-on-us-targets-warns-fbi-12424126#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 12:03:06 +0530",
-      "summary": "We could call him 'Mauna' Lisa, perhaps, invoking the Hindi (and Tamil) word that was once used by then opposition leader PM Modi to describe Manmohan Singh as Maun Mohan'."
+      "published": "Sun, 06 Dec 2026 10:57:21 +0530",
+      "summary": "The warning comes amid a series of recent intrusions into US government systems that officials increasingly suspect were carried out by hackers affiliated with China using an AI-powered tool."
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "Expired Ingredients Found At Campa Bottling Plant In Karnataka, Company Responds",
-      "title_zh": "卡纳塔克邦的Campa灌装厂发现过期原料，公司做出回应",
-      "url": "https://www.ndtv.com/india-news/expired-ingredients-found-fssai-at-campa-bottling-plant-in-karnataka-company-responds-12420763#publisher=newsstand",
+      "title": "Over 5,500 Rajasthan Sarpanches Depend On Others To Read And Write",
+      "title_zh": "超过 5500 名拉贾斯坦邦村长需要依靠他人读写",
+      "url": "https://www.ndtv.com/india-news/over-5-500-rajasthan-sarpanches-depend-on-others-to-read-and-write-12424096#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 11:44:36 +0530",
-      "summary": "FSSAI has stepped up enforcement activities across India to ensure safe food for people this year."
+      "published": "Sun, 06 Dec 2026 10:46:28 +0530",
+      "summary": "Many of those who were recently elected are unable to read or write"
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "3rd-Year IIT Madras BTech Student Found Dead At Campus",
-      "title_zh": "印度理工学院马德拉斯分校大三工学学士学生在校园内被发现身亡",
-      "url": "https://www.ndtv.com/india-news/3rd-year-iit-madras-btech-student-found-dead-at-campus-12420334#publisher=newsstand",
+      "title": "Delhi Air Quality Remains 'Very Poor' With AQI At 330",
+      "title_zh": "德里空气质量仍为“极差”，空气质量指数为330",
+      "url": "https://www.ndtv.com/delhi-news/delhi-air-quality-remains-very-poor-with-aqi-at-330-12423976#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 11:31:09 +0530",
-      "summary": "IIT Madras said student wellbeing is a continuing, whole-campus commitment."
+      "published": "Sun, 06 Dec 2026 10:37:32 +0530",
+      "summary": "Delhi logged a minimum temperature of 13 degrees Celsius on Sunday."
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "Opinion: Opinion | How America Is Using Trade To Put India's Economic Ambitions On Trial",
-      "title_zh": "观点：观点 | 美国如何利用贸易来考验印度的经济雄心",
-      "url": "https://www.ndtv.com/opinion/how-america-is-using-trade-to-put-indias-economic-ambitions-on-trial-12420670#publisher=newsstand",
+      "title": "US Probes F-16 Crash Near Hormuz, Iran Claims It Was Friendly Fire: Report",
+      "title_zh": "美国调查霍尔木兹附近F-16坠毁事件，伊朗声称是误伤：报道",
+      "url": "https://www.ndtv.com/world-news/us-probes-f-16-crash-near-hormuz-iran-claims-it-was-friendly-fire-report-12423618#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 11:24:05 +0530",
-      "summary": "The US position seems to be that India must not prepare its economy for the future, must not have an industrial policy, and must not develop a degree of self-sufficiency in certain critical sectors."
+      "published": "Sun, 06 Dec 2026 10:35:41 +0530",
+      "summary": "The US military had announced the incident on social media."
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "Anti-Terror Agency Chargesheets 10 In Killing Of 6 Naga Civilians In Manipur",
-      "title_zh": "反恐机构对在曼尼普尔邦杀害6名纳加平民的10人提起诉讼",
-      "url": "https://www.ndtv.com/india-news/anti-terror-agency-national-investigation-agency-nia-chargesheets-10-in-killing-of-6-naga-civilians-in-manipur-12420637#publisher=newsstand",
+      "title": "Bangladesh Emerging As \"New Centre\" Of Terrorism: Suvendu Adhikari",
+      "title_zh": "苏文杜·阿迪卡里：孟加拉国正成为恐怖主义的“新中心”",
+      "url": "https://www.ndtv.com/india-news/west-bengal-chief-minister-suvendu-adhikari-claims-bangladesh-emerging-as-new-centre-of-terrorism-12421699#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 11:23:35 +0530",
-      "summary": "The chargesheet was filed on Friday before the NIA Special Court"
+      "published": "Sun, 06 Dec 2026 10:34:44 +0530",
+      "summary": "Suvendu Adhikari described Bangladesh as an emerging centre of terrorism"
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "26 Dead After Truck Catches Fire In Tunnel In China, Trapping Many People",
-      "title_zh": "中国一辆卡车在隧道内起火，多人被困，造成26人死亡",
-      "url": "https://www.ndtv.com/world-news/china-jikeng-tunnel-fire-22-killed-after-truck-catches-fire-in-tunnel-in-chinas-shenyang-haikou-expressway-12420078#publisher=newsstand",
+      "title": "Trump's \"Strange Love Affair\" With Asim Munir May End With Presidency: Fareed Zakaria",
+      "title_zh": "法里德·扎卡利亚：特朗普与阿西姆·穆尼尔的“奇特情谊”可能随着总统任期结束而告终",
+      "url": "https://www.ndtv.com/world-news/trumps-strange-love-affair-with-pakistans-asim-munir-may-end-with-presidency-fareed-zakaria-12423951#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 11:21:45 +0530",
-      "summary": "It was not immediately clear what caused the fire."
+      "published": "Sun, 06 Dec 2026 10:30:29 +0530",
+      "summary": "Fareed Zakaria said India could get an opportunity to renegotiate trade agreement with US in 2029"
     },
     {
       "source": "NDTV - Top Stories",
-      "title": "Court Orders Removal Of 'Madirapan' Song From Salman Khan's Maatrubhumi",
-      "title_zh": "法院下令从萨尔曼·汗的《Maatrubhumi》中删除歌曲《Madirapan》",
-      "url": "https://www.ndtv.com/india-news/court-orders-removal-of-madirapan-song-from-salman-khans-maatrubhumi-12418905#publisher=newsstand",
+      "title": "Injured Tiger Who Escaped From Cage Spotted Inside Chennai Zoo, Rescue Ops On",
+      "title_zh": "从笼中逃出的受伤老虎在钦奈动物园内被发现，救援行动正在进行中",
+      "url": "https://www.ndtv.com/tamil-nadu-news/injured-tiger-who-escaped-from-cage-spotted-within-rescue-centre-near-chennai-12423724#publisher=newsstand",
       "region": "India",
-      "published": "Sat, 05 Dec 2026 11:17:02 +0530",
-      "summary": "The court was informed that the song had been in the public domain since November 19."
+      "published": "Sun, 06 Dec 2026 10:12:15 +0530",
+      "summary": "The tiger reportedly escaped after opening the latch of its cage, which officials said had a defect."
     },
     {
       "source": "NHK News",
@@ -1041,138 +1041,183 @@
     },
     {
       "source": "The Korea Times",
-      "title": "When AI fails, women in Korea are left to pick up the pieces",
-      "title_zh": "当人工智能失灵时，韩国的女性不得不收拾残局",
-      "url": "https://www.koreatimes.co.kr/southkorea/society/20261205/when-ai-fails-women-in-korea-are-left-to-pick-up-the-pieces?utm_source=rss",
+      "title": "[COVER STORY] Lee moves into Cheong Wa Dae residence",
+      "title_zh": "[封面故事] 李在镕搬入青瓦台官邸",
+      "url": "https://www.koreatimes.co.kr/southkorea/politics/20261206/lee-moves-into-cheong-wa-dae-residence?utm_source=rss",
       "region": "South Korea",
-      "published": "Sat, 05 Dec 2026 07:17:02 GMT",
-      "summary": "From artificial intelligence (AI) assistants calling customer service centers to frustrated customers venting at human agents, automation is creating a new layer of invisible labor. “I’m calling as your customer’s AI assistant.” An unusual type of customer has been calling Korean financial service centers since last month: AI. Kim Ji-hyun, a pseudonym for a bank customer service representative with eight years of experience, has witnessed firsthand how quickly the technology is changing her workplace. “At first, I received about one such call a week, but within two weeks, that increased to two or three a day,” Kim said. One day, as she was about to end a call with her usual farewell — “Have a nice day. This is Kim Ji-hyun” — she hesitated. Who, exactly, was she wishing a nice day? AI has evolved beyond answering users’ questions within seconds. It can now make phone calls on their behalf. But for the human workers on the receiving end, dealing with these tireless digital assistants is proving anything but convenient. One of the biggest challenges arises when identity v"
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "President Lee Jae Myung and first lady Kim Hea Kyung moved into the Cheong Wa Dae residence on Sunday afternoon, making Lee the first sitting president to live at the compound since Moon Jae-in left on his last day in office on May 9, 2022 — a gap the presidential office put at 1,672 days. The move ends Lee's nearly yearlong commute from the Hannam-dong residence in central Seoul his predecessor Yoon Suk Yeol had used. Lee is expected to report to work from the residence for the first time Monday. “With President Lee Jae Myung and the first lady moving into the residence, Cheong Wa Dae is fully back in place as the center of government operations,” presidential spokesperson Kim Sung-wan said in a statement. Lee began work at Cheong Wa Dae on Dec. 29, 2025, but the residence was still being renovated. For the next 11 months, he traveled to work from Hannam-dong, requiring regular motorcade trips between the two sites. Sunday's move puts Lee's home on the same grounds as his office and the national crisis management center. The presidential office said it refurbished the main buildin"
     },
     {
       "source": "The Korea Times",
-      "title": "Korean companies want migrant workers to stay longer, but also fear job-switching",
-      "title_zh": "韩国企业希望外籍劳工留下来工作更长时间，但也担心他们跳槽",
-      "url": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261205/korean-companies-want-migrant-workers-to-stay-longer-but-also-fear-job-switching?utm_source=rss",
+      "title": "How Cheong Wa Dae became presidential home again",
+      "title_zh": "青瓦台如何再次成为总统府",
+      "url": "https://www.koreatimes.co.kr/southkorea/politics/20261206/how-cheong-wa-dae-became-presidential-home-again?utm_source=rss",
       "region": "South Korea",
-      "published": "Sat, 05 Dec 2026 07:17:02 GMT",
-      "summary": "Small and mid-sized Korean companies want to keep foreign workers for longer, but they are also wary of letting those workers change employers freely, a new report showed on Friday. The survey covered 310 manufacturing, construction and service firms with fewer than 300 employees that hire migrant workers on the E-9 nonprofessional employment visa. It was released by the Korea Enterprises Federation, a major business advocacy group. Under the current Employment Permit System, E-9 workers can stay for up to four years and 10 months per entry: an initial three years, plus a further one year and 10 months if their employer rehires them. Of the 310 firms, 172 said the current limit is not appropriate. When asked what stay would be appropriate, they gave an average of 6.3 years. Sixty-four percent chose five to under 10 years, and 15.6 percent chose 10 years or more. The remaining 20.4 percent chose a period shorter than five years. Overall, 49.4 percent of firms named the “short permitted stay” as their biggest institutional difficulty, up from 31.4 percent in 2023, 41.3 percent in 2024"
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "President Lee Jae Myung moved into the Cheong Wa Dae residence Sunday, completing a yearlong return to the compound that had served as the seat of the presidency for more than seven decades before his predecessor relocated to Yongsan. Lee had been working at Cheong Wa Dae since late December 2025 but commuting from the Hannam-dong residence, central Seoul, where former President Yoon Suk Yeol had lived. With the move, the compound is once again both the president's office and home — a role it held from 1948 until Yoon's relocation in 2022. Cheong Wa Dae became the seat of the presidency in 1948, when Syngman Rhee began using the former Japanese governor-general’s residence as his office and home. The compound was known as Gyeongmudae until President Yun Po-sun renamed it Cheong Wa Dae. The current main building and residence, designed in traditional Korean architectural style, was completed in 1990 under President Roh Tae-woo. On his last day in office on May 9, 2022, President Moon Jae-in walked out of Cheong Wa Dae with first lady Kim Jung-sook and shook hands with supporters gath"
     },
     {
       "source": "The Korea Times",
-      "title": "[Reporter's Notebook] In role reversal, president steps in to mend ruling party rift over dinner",
-      "title_zh": "【记者手记】角色互换，总统在晚宴上出面弥合执政党内部分歧",
-      "url": "https://www.koreatimes.co.kr/southkorea/politics/20261205/reporters-notebook-in-role-reversal-president-steps-in-to-mend-ruling-party-rift-over-dinner?utm_source=rss",
+      "title": "Rain to persist in December before Korea turns colder, snowy",
+      "title_zh": "12月降雨将持续，随后韩国将转冷并下雪",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20261206/rain-to-persist-in-december-before-korea-turns-colder-snowy?utm_source=rss",
       "region": "South Korea",
-      "published": "Sat, 05 Dec 2026 07:17:02 GMT",
-      "summary": "When ruling Democratic Party of Korea (DPK) Chairman Kim Min-seok offered his predecessor, Jung Chung-rae, the seat beside him at a documentary screening, Thursday, Jung said he could see better from farther back and sat two rows behind him. Jung’s choice made visible a rift that has deepened since Kim took office in August, with a lawmaker aligned with President Lee Jae Myung taking the seat next to Kim, himself a Lee loyalist, and Jung’s allies gathering around the former chairman. The rift, intensified in Kim’s bitter Aug. 17 leadership race against Jung, has put the president in an awkward reversal of roles. On Monday, he is scheduled to invite Kim, Jung and other senior DPK lawmakers for dinner at Cheong Wa Dae in Seoul in his latest attempt to bring together the ruling party that is supposed to back him in governing the country. Lee previously hosted Kim and Jung on Aug. 19, met with the new party leadership on Aug. 25 and received Jung separately on Oct. 1. “A president usually sits down with ruling party leaders to ask for their help in getting his policies through the Nat"
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "Torrential rain is drenching Korea in an unusually wet December, with downpours expected to persist until midweek, the Korea Meteorological Administration (KMA) said Sunday. According to the KMA, Sunday, temperatures are expected to remain relatively mild for December despite the rain, but will gradually drop from Wednesday afternoon, with heavy snowfall possible in mountainous areas of Gangwon Province. As temperatures fall, rain is likely to turn to snow or a mixture of rain and snow in Gangwon Province from Wednesday afternoon and in northern parts of the Seoul metropolitan area on Thursday. Precipitation could continue through Saturday in eastern Gangwon Province. The unusually heavy winter rainfall is linked to El Niño, a climate phenomenon characterized by warmer-than-average sea surface temperatures in the central and eastern Pacific. El Niño tends to bring warmer and wetter winters to Korea, with above-average precipitation expected throughout this winter. A series of low-pressure systems passing over the Korean Peninsula, combined with an influx of warm, moist air from the south"
     },
     {
       "source": "The Korea Times",
-      "title": "Cheong Wa Dae declines to confirm report on possible replacement of US envoy",
-      "title_zh": "青瓦台拒绝证实有关可能更换美国特使的报道",
-      "url": "https://www.koreatimes.co.kr/southkorea/20261205/cheong-wa-dae-declines-to-confirm-report-on-possible-replacement-of-us-envoy?utm_source=rss",
+      "title": "Gov't to provide free access to paid versions of generative AI services for university students",
+      "title_zh": "政府将为大学生提供生成式人工智能服务的付费版本免费使用权限",
+      "url": "https://www.koreatimes.co.kr/southkorea/education/20261206/govt-to-provide-free-access-to-paid-versions-of-generative-ai-services-for-university-students?utm_source=rss",
       "region": "South Korea",
-      "published": "Sat, 05 Dec 2026 07:17:02 GMT",
-      "summary": "Cheong Wa Dae on Friday declined to confirm a news report that it was moving to replace Ambassador to the United States Kang Kyung-wha. The response came after TV Chosun reported that the presidential office was conducting credential checks on a potential successor to Kang amid continued calls from the business sector for her replacement. The report said former Deputy National Security Adviser Kim Hyun-chong is a likely candidate. \"We cannot confirm any (reports) on personnel matters,\" Cheong Wa Dae said, urging caution against \"speculative reports.\""
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "The education ministry said Sunday it will launch a program in March next year to provide university students with free access to paid versions of generative artificial intelligence (AI) services. Under the program, the government will provide around 20 billion won ($15.1 million) to universities next year to support AI subscriptions for undergraduate and graduate students, with universities also covering part of the costs. The program aims to prevent disparities in AI access among students due to their financial circumstances as proficiency in AI tools has become increasingly important for their studies, research and employment, the ministry said. A recent survey conducted by the ministry showed that 167 universities across the country expressed interest in participating in the program. The ministry said it plans to offer larger subsidies to universities with limited resources, such as small private universities outside the capital region, to ease their financial burden."
     },
     {
       "source": "The Korea Times",
-      "title": "Seoul subway vendors make grueling daily rounds for survival",
-      "title_zh": "首尔地铁摊贩每天辛苦奔波，只为谋生",
-      "url": "https://www.koreatimes.co.kr/southkorea/20261205/seoul-subway-vendors-make-grueling-daily-rounds-for-survival?utm_source=rss",
+      "title": "Kookmin University doctoral student co-authors paper in international finance journal",
+      "title_zh": "国民大学博士生在国际金融期刊上发表合著论文",
+      "url": "https://www.koreatimes.co.kr/southkorea/education/20261206/kookmin-university-doctoral-student-co-authors-paper-in-international-finance-journal?utm_source=rss",
       "region": "South Korea",
-      "published": "Sat, 05 Dec 2026 07:17:02 GMT",
-      "summary": "“Here are knee braces, just 10,000 won ($7)! They sell for 38,000 won on home shopping channels.” At around 10 a.m. on Oct. 19, after the morning rush had eased, an 80-year-old vendor surnamed Han boarded a Seoul Station-bound train at Guro Station on Subway Line 1, pulling a handcart as he began pitching his products. His salesmanship was polished, even demonstrating how to wear the knee braces. Passengers showed little interest. Some glanced up briefly before returning their eyes to their phones. Still, Han was in luck that day. One passenger gestured to him and bought an item. Han makes his living selling goods on the subway. Rainy and snowy days are the only days he stays away. On weekdays, he heads to the stations to sell knee braces, cellphone holders and other sundry items. What began as a way to make ends meet has turned into a 28-year career. Han shared one of his sales tricks: “You just focus on the one person who shows interest. Once one person buys something, others nearby follow suit.” After accompanying subway vendors throughout October, it became clear that they ha"
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "A doctoral student at Kookmin University has co-authored a paper in an international finance journal examining how stock analysts’ reputations influence their information processing and earnings forecasts following corporate earnings disclosures. Wang Yanjun, a doctoral student in the Department of Global Management at the university’s graduate school, conducted an empirical analysis of corporate earnings disclosures and analysts’ earnings forecasts in China’s capital markets from 2011 to 2025. Unlike previous studies, the research included not only analysts who issued reports following corporate earnings disclosures but also those who had previously covered the companies but did not issue additional reports. The findings showed that “star analysts” were more likely than their peers to issue reports on the day of a corporate earnings disclosure or the following day. However, differences in earnings forecast accuracy emerged only under certain conditions, such as when companies provided wider ranges in their earnings guidance. The study, titled “When Disclosure Becomes a Benc"
+    },
+    {
+      "source": "The Korea Times",
+      "title": "Korean medical institutions' overseas expansion reports up 4.5-fold in decade",
+      "title_zh": "韩国医疗机构的海外扩张报告在十年内增长了4.5倍",
+      "url": "https://www.koreatimes.co.kr/southkorea/health/20261206/korean-medical-institutions-overseas-expansion-reports-up-45-fold-in-decade?utm_source=rss",
+      "region": "South Korea",
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "The number of overseas expansion cases reported by Korean medical institutions has increased 4.5-fold over the past decade, a local think tank said Sunday. According to the Korea Health Industry Development Institute, a total of 45 overseas expansion cases were reported last year, up from 10 in 2016. From 2016 through last year, a cumulative 294 overseas expansion cases were reported, the institute said. The destinations for overseas expansion have also diversified. While Korean medical institutions expanded into seven countries in 2016, the figure rose to 19 last year, including Nepal and Kyrgyzstan. The trend is also expected to extend beyond dermatology and plastic surgery clinics, with expansion increasingly involving a wider range of medical specialties."
+    },
+    {
+      "source": "The Korea Times",
+      "title": "Jeonbuk National University steps up efforts to prevent exam cheating",
+      "title_zh": "全北国立大学加大力度杜绝考试作弊",
+      "url": "https://www.koreatimes.co.kr/southkorea/education/20261206/jeonbuk-national-university-steps-up-efforts-to-prevent-exam-cheating?utm_source=rss",
+      "region": "South Korea",
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "Jeonbuk National University has introduced stringent measures to prevent cheating and ensure fairness in on-campus exams, including midterms and finals, the university said. The measures come amid growing public concern over cheating in various nationwide examinations involving artificial intelligence (AI)-powered electronic devices such as smart glasses. The university said it developed the measures in response to increasingly sophisticated forms of cheating facilitated by advances in AI technology. The measures will take effect starting with the final exams of the second semester of the 2026 academic year. To support their implementation, the university revised relevant guidelines and strengthened disciplinary standards last month. “Through these measures, the university aims to establish a comprehensive system covering all stages of exam management, from preventive measures before exams and on-site monitoring during exams to strict action against violations,” said Yang O-bong, the university’s president. “The university also plans to improve its institutional framework to furth"
+    },
+    {
+      "source": "The Korea Times",
+      "title": "Ex-DPK leader calls for sweeping party reform amid growing internal tensions",
+      "title_zh": "随着内部紧张局势加剧，前民主党领袖呼吁进行全面党内改革",
+      "url": "https://www.koreatimes.co.kr/southkorea/politics/20261206/ex-dpk-leader-calls-for-sweeping-party-reform-amid-growing-internal-tensions?utm_source=rss",
+      "region": "South Korea",
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "Former Democratic Party of Korea (DPK) leader Jung Chung-rae called for a sweeping overhaul of the party Sunday, criticizing the current leadership amid an escalating factional rift. Rep. Jung made the call at a press conference at the National Assembly, accusing the leadership of turning a party he said was \"the most democratic, the fairest and the most caring toward its members\" into one at risk of being branded an unconstitutional and lawbreaking party. \"We must take responsibility where necessary, make decisions when needed, and be reborn into a strong and capable party that acts swiftly,\" he said. The remarks came amid growing tensions between Jung and DPK leader Kim Min-seok over a series of internal disputes, including Kim's previous allegations over secret collusion between party lawmakers and the Shincheonji Church of Jesus, a nonmainstream religious sect. Last month, Kim admitted that an internal party investigation had found no evidence of such collusion and apologized, though Jung and lawmakers aligned with him have continued to demand further explanations over the allegation"
+    },
+    {
+      "source": "The Korea Times",
+      "title": "Gen Z students to share stories, question convention at RAS Korea Youth Forum",
+      "title_zh": "Z世代学生在RAS韩国青年论坛上分享故事，质疑传统",
+      "url": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261206/gen-z-students-to-share-stories-question-convention-at-ras-korea-youth-forum?utm_source=rss",
+      "region": "South Korea",
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "Royal Asiatic Society (RAS) Korea will host its fifth Youth Forum, with nine university students taking part in three presentations under the theme \"Lost in Translation: Gen Z Korea.\" The presenters are all students of Seoul Women's University professor David Tizzard, who is also a Korea Times columnist. The students will explore the language, values and culture that shape their experiences in navigating family, fate, social media, education and mental health. They will share stories of acceptance, love and (for the most part) positivity. \"It's fascinating to see how, when given the chance to speak in their own words, they reach for topics of warmth and compassion rather than anger and frustration,\" Tizzard said. \"Every generation grows up with stories about what's normal,\" said Kim Ha-jin, one of the presenters. \"That being too close to your mother means you're not independent. That mental illness is something you don't talk about. That success means following one clear path. We grew up with these stories too, and in many ways, our generation is rewriting them. Sometimes through jokes,"
+    },
+    {
+      "source": "The Korea Times",
+      "title": "Sejong University professor's proposed counter-drone data exchange standard passes ISO vote",
+      "title_zh": "世宗大学教授提出的反无人机数据交换标准通过ISO投票",
+      "url": "https://www.koreatimes.co.kr/southkorea/education/20261206/sejong-university-professors-proposed-counter-drone-data-exchange-standard-passes-iso-vote?utm_source=rss",
+      "region": "South Korea",
+      "published": "Sun, 06 Dec 2026 07:02:03 GMT",
+      "summary": "A Sejong University professor's proposal for an international standard on data exchange for detecting, tracking and identifying unmanned aircraft systems (UAS) has passed an International Organization for Standardization (ISO) vote, the university said. The proposal, submitted by Lee Jong-hyouk, a professor in the university’s Department of Computer and Information Security, passed the ISO new work item proposal ballot on Nov. 23. The draft standard aims to establish a common data exchange framework that allows control systems from different manufacturers to share information on the locations and flight paths of unmanned aerial vehicles (UAVs), including drones, detected by equipment such as radars and cameras. “Control systems must be able to directly process location data on drones and other UAVs detected by radar so that the information can be integrated with data from other equipment,” Lee said. “The purpose of this proposal is to establish common standards specifying what data should be exchanged and how, enabling equipment from different manufacturers to work together,” h"
     },
     {
       "source": "Saudi Gazette",
-      "title": "Saudi Arabia amends Law of Legal Practice, expands scope of foreign law firms",
-      "title_zh": "沙特阿拉伯修订《法律执业法》，扩大外国律师事务所的业务范围",
-      "url": "https://saudigazette.com.sa/article/666741/saudi-arabia/saudi-arabia-amends-legal-practice-law-expands-scope-of-foreign-law-firms",
+      "title": "Quartet foreign ministers back mediation efforts for regional de-escalation",
+      "title_zh": "四方外长支持旨在实现地区局势降级的调解努力",
+      "url": "https://saudigazette.com.sa/article/666758/saudi-arabia/quartet-foreign-ministers-back-mediation-efforts-for-regional-de-escalation",
       "region": "Saudi Arabia",
-      "published": "Fri, 04 Dec 2026 19:43:04 +0300",
-      "summary": "RIYADH — Saudi Arabia’s Cabinet has approved amendments to the Law of Legal Practice, allowing law firms to establish professional companies and expanding the scope of activities that licensed foreign law firms may undertake in the Kingdom.The amendments maintain the exclusive right of registered practicing Saudi lawyers to represent clients before judicial authorities and provide legal consultations related to Saudi laws.The amendments cover the first paragraphs of Articles 50 and 51 of the Law of Legal Practice, issued under Royal Decree No. M/38 dated Rajab 28, 1422 AH, according to the official gazette Umm Al-Qura on Friday.The amended first paragraph of Article 50 allows law firms to establish professional companies in accordance with relevant statutory provisions and the requirements stipulated in the law’s implementing regulations.The amended first paragraph of Article 51 defines the scope of activities that foreign law firms licensed to practice in the Kingdom may undertake.Under the amendment, licensed foreign law firms are permitted to engage in all activities associated with the legal profession, subject to statutory restrictions governing legal representation and consultations related to Saudi laws.The amendment stipulates that representation of clients before the authorities specified in Article 1 of the Law of Legal Practice remains restricted to Saudi lawyers registered on the roll of practicing lawyers.These authorities include courts, the Board of Grievances and committees established under laws, orders and decisions to adjudicate cases falling within their respective jurisdictions.The amendment also reserves the provision of legal consultations related to Saudi laws exclusively for registered practicing Saudi lawyers."
+      "published": "Sat, 05 Dec 2026 21:58:52 +0300",
+      "summary": "DOHA — Foreign ministers of the Regional Quartet, comprising Saudi Arabia, Egypt, Pakistan, and Türkiye, held their seventh meeting on the sidelines of the Doha Forum 2026 in Doha on Saturday.They discussed key regional and international developments, particularly efforts to de-escalate and contain tensions, bolster diplomacy to address current crises, and consolidate security, peace, and stability in the region.The ministers reaffirmed their support for mediation effortsundertaken by Pakistan and Qatar in coordination with other regional countries. They also stressed their commitment to strengthening joint coordination and consultation and backing political solutions that take into account the interests and security considerations of countries in the region while safeguarding their sovereignty and independence. Saudi Foreign Minister Prince Faisal bin Farhan and foreign ministers of Egypt, Pakistan, and Türkiye attended the meeting."
     },
     {
       "source": "Saudi Gazette",
-      "title": "ZATCA foils attempt to smuggle 15.8 kg of methamphetamine at Empty Quarter border crossing",
-      "title_zh": "ZATCA挫败企图在鲁卜哈利沙漠边境口岸走私15.8公斤甲基苯丙胺的行动",
-      "url": "https://saudigazette.com.sa/article/666739/saudi-arabia/saudi-customs-foils-attempt-to-smuggle-1587-kg-of-methamphetamine",
+      "title": "Saudi Customs ports record 962 contraband seizures last week",
+      "title_zh": "沙特海关港口上周查获962起走私案件",
+      "url": "https://saudigazette.com.sa/article/666757/saudi-arabia/saudi-customs-ports-record-962-contraband-seizures-last-week",
       "region": "Saudi Arabia",
-      "published": "Fri, 04 Dec 2026 16:39:48 +0300",
-      "summary": "RIYADH — Saudi customs authorities at the Empty Quarter border crossing have foiled an attempt to smuggle 15.870 kilograms of methamphetamine, commonly known as shabu, concealed in a truck entering the Kingdom.Zakat, Tax and Customs Authority (ZATCA) spokesperson Hamoud Al-Harbi said the drugs were discovered hidden inside the truck’s air filter compartment during customs inspection using security technologies and detection dogs.Al-Harbi stressed that ZATCA continues to tighten controls on the Kingdom’s imports and exports across all customs ports and remains vigilant against smuggling attempts.He said the efforts reflect one of the authority’s key strategic objectives of enhancing community security and protecting society by combating the smuggling of narcotics and other prohibited substances, in coordination with the Ministry of Interior and the General Directorate of Narcotics Control.Al-Harbi urged the public to contribute to combating smuggling and protecting society and the national economy by reporting suspicious activities through the designated security hotline (1910), email or the international number (+9661910).He emphasized that reports concerning smuggling crimes and violations of the Common Customs Law are handled with complete confidentiality, with financial rewards granted to informants whose reports are verified."
+      "published": "Sat, 05 Dec 2026 20:58:54 +0300",
+      "summary": "RIYADH — The Zakat, Tax and Customs Authority (ZATCA) recorded 962 seizures of contraband at Saudi Arabia’s land, sea, and air Customs ports last week. The seizures include 38 items of narcotics, including hashish, cocaine, heroin, crystal meth (shabu), and Captagon pills; 233 other prohibited goods; 696 tobacco and tobacco products; and 11 seizures of cash. The seizures were part of the authority’s ongoing efforts to strengthen security and protect society from prohibited goods. ZATCA reaffirmed its commitment to strict customs control of Saudi Arabia’s imports and exports to protect society, in continuous cooperation and coordination with partner entities. It urged the public to help combat smuggling and protect society and the national economy by reporting through the security hotline (1910), by email at 1910@zatca.gov.sa, or from abroad at +9661910. Reports of smuggling and violations of the Unified Customs Law are handled in strict confidence, and a financial reward is given to the informant if the information proves accurate."
     },
     {
       "source": "Saudi Gazette",
-      "title": "King Salman offers condolences to Syrian president over deaths of officers during joint naval training",
-      "title_zh": "萨勒曼国王就叙利亚总统在联合海军训练期间的军官死亡事件表示哀悼",
-      "url": "https://saudigazette.com.sa/article/666738/saudi-arabia/king-salman-offers-condolences-to-syrian-president-over-deaths-of-naval-officers",
+      "title": "Saudi Arabia deports 9,955 illegal residents in a week",
+      "title_zh": "沙特阿拉伯在一周内驱逐了9955名非法居留者",
+      "url": "https://saudigazette.com.sa/article/666756/saudi-arabia/saudi-arabia-deports-9955-illegal-residents-in-a-week",
       "region": "Saudi Arabia",
-      "published": "Fri, 04 Dec 2026 16:32:48 +0300",
-      "summary": "RIYADH — Custodian of the Two Holy Mosques King Salman has sent a cable of condolences to Syrian President Ahmed Al-Sharaa over the deaths and injuries of Syrian Defense Ministry officers during a joint naval training exercise with the Royal Saudi Naval Forces.“We received with deep pain and sorrow the news of the deaths and injuries of officers from the Syrian Ministry of Defense during a joint naval training exercise with the Royal Saudi Naval Forces,” King Salman said.The King extended his heartfelt condolences and sincere sympathies to President Al-Sharaa, the families of the deceased and the brotherly Syrian people.King Salman prayed to Almighty Allah to grant the deceased His vast mercy and forgiveness, bestow patience and solace upon their families, grant the injured a speedy recovery, and protect the Syrian president and people from all harm."
+      "published": "Sat, 05 Dec 2026 20:52:04 +0300",
+      "summary": "RIYADH — Saudi security authorities arrested a total of 8,871 illegal residents in a week. The arrests were made in the joint inspections, carried out by the security forces in collaboration with the relevant government agencies, during the period between November 26 and December 2, the Ministry of Interior announced on Saturday. Those who were arrested include 4,674 violators of the Residency Law, 2,274 violators of the Border Security Law, and 1,923 violators of the Labor Law. A total of 9,955 illegal residents were deported while 24,573 violators were referred to their diplomatic missions to obtain travel documents and 7,800 violators were referred to complete their travel reservations. The total number of people who were arrested while trying to cross the border into the Kingdom accounted for 1,246. A total of 25 people were arrested while attempting to leave the Kingdom illegally. Some 21 people, who were involved in giving transportation, shelter, and employment for violators were also arrested. A total of 38,487 expatriates, including 36,128 men and 2,359 women, are currently undergoing procedures to enforce legal measures for violations. The Ministry of Interior has warned that any person, who facilitates the illegal entry of individuals into the Kingdom, transports them on its territory, provides them with shelter or any other assistance or service, will be penalized with up to 15 years in prison and a fine of up to SR1 million, and that the vehicles used for transportation or houses used for giving shelter will be confiscated. The ministry urged the public to report any cases of violation by calling the number 911 in the regions of Makkah, Riyadh, and the Eastern Province and the numbers 999 and 996 in the rest of the Kingdom’s regions."
     },
     {
       "source": "Saudi Gazette",
-      "title": "Coalition intercepts Houthi cruise missile in Riyadh region, vows firm response to attacks on civilians",
-      "title_zh": "联军在利雅得地区拦截胡塞巡航导弹，并誓言对平民遇袭事件作出坚决回应",
-      "url": "https://saudigazette.com.sa/article/666737/saudi-arabia/coalition-intercepts-houthi-cruise-missile-in-riyadh-region",
+      "title": "Saudi, Egyptian foreign ministers discuss efforts for regional de-escalation",
+      "title_zh": "沙特、埃及外长讨论区域局势降级工作",
+      "url": "https://saudigazette.com.sa/article/666755/saudi-arabia/saudi-egyptian-foreign-ministers-discuss-efforts-for-regional-de-escalation",
       "region": "Saudi Arabia",
-      "published": "Fri, 04 Dec 2026 16:29:58 +0300",
-      "summary": "RIYADH — Air defenses intercepted and destroyed a cruise missile in the Riyadh region launched by the terrorist Houthi militia, the Coalition to Restore Legitimacy in Yemen announced early Friday.Coalition spokesperson Maj. Gen. Turki Al-Maliki said that deliberate attacks by the terrorist Houthi militia targeting civilians and civilian objects would be met with a firm response."
+      "published": "Sat, 05 Dec 2026 20:25:37 +0300",
+      "summary": "DOHA — Minister of Foreign Affairs Prince Faisal bin Farhan met with Egyptian Minister of Foreign Affairs, International Cooperation and Egyptian Expatriates Dr. Badr Abdelatty in Doha on Saturday. The meeting was held on the sidelines of the Doha Forum 2026.The ministers reviewed the longstanding fraternal relations between the two countries and their peoples and ways to strengthen joint coordination on Arab issues. They also discussed regional developments and efforts to contain crises and support diplomatic solutions.Saudi Ambassador to Qatar Prince Saad bin Mansour; Director General of the General Department for Policy Planning Prince Dr. Abdullah bin Khalid bin Saud Al-Kabeer; Advisor to the Minister of Foreign Affairs for Political Affairs Prince Musab bin Mohammed Al-Farhan; and Advisor and Envoy of the Minister of Foreign Affairs for Negotiations and Peace Efforts Manal Radwan attended the meeting."
     },
     {
       "source": "Saudi Gazette",
-      "title": "Second Persian onager foal born at royal reserve, CEO tells Saudi Gazette",
-      "title_zh": "首席执行官在接受《沙特公报》采访时表示，第二匹波斯野驴驹在皇家保护区出生",
-      "url": "https://saudigazette.com.sa/article/666729/saudi-arabia/second-persian-onager-foal-born-at-saudi-reserve-ceo-says",
+      "title": "Al-Maliki: Coalition delivers decisive military response against Houthi militia",
+      "title_zh": "马利基：联军对胡塞武装采取了果断的军事回应",
+      "url": "https://saudigazette.com.sa/article/666754/saudi-arabia/al-maliki-coalition-delivers-decisive-military-response-against-houthi-militia",
       "region": "Saudi Arabia",
-      "published": "Fri, 04 Dec 2026 09:59:01 +0300",
-      "summary": "TABUK — A second Persian onager foal was born in November 2026 at Prince Mohammed bin Salman Royal Reserve, and a third is expected this winter, the reserve’s CEO Andrew Zaloumis told Saudi Gazette.The newborn was soon suckling and galloping around its mother. The reserve’s first foal, the first onager born and bred in Saudi Arabia in more than a century, is now 18 months old and has rejoined the main herd. Zaloumis estimates that about 600 Persian onagers remain in the wild worldwide.In an interview marking World Wildlife Conservation Day on Dec. 4, Zaloumis said the reserve will release five Nubian ibex from its breeding program into the Jabal Qaraqir mountains this winter. Each will wear a tracking collar so researchers can follow the herds across terrain where the animals are difficult to observe.The reserve also plans to reintroduce the caracal in 2027. The wild cat would be the first predator reintroduced under the program. How caracals fare alongside the reserve’s Arabian wolves will help determine when it can consider bringing back larger predators, including, in the longer term, the Asiatic lion. Read the full interview below. **media[2803918]** Q: How is the first Saudi-born onager foal doing, and what news do you have of the two foals you were expecting this winter?A: Our first foal, the first born and bred in Saudi Arabia in over a century, is now 18 months old and full of life. He has rejoined the main herd. Last month a new foal was born. From the moment of birth it has been full of vigor, suckling and galloping around its mother. We are waiting to welcome the third this winter.Every birth of such an endangered species is significant. It is estimated that just 600 Persian onagers remain in the wild globally. These births are the next step in restoring onagers to the Kingdom’s landscapes and are advancing the goals of the Saudi Green Initiative. **media[2803920]** Q: What will the winter release of Nubian ibex tell you about their prospects in the wild?A: In the mountainous Jabal Qaraqir section of the reserve, we’re protecting one of Arabia’s most significant wild Nubian ibex populations. Our role is to give them the space and security they need to rebound.This winter, we will release the first five ibex from our breeding program into the wild, which will boost both numbers and genetic diversity. Because they’re such an elusive species living in extreme terrain, we still have a lot to learn about how they live. That’s why the ibex we release will wear real-time tracking collars. Seeing how their herds navigate the landscape gives us the data we need to conserve them. Q: What has to happen before the reserve can consider bringing back the Asiatic lion?A: Rewilding is like building a pyramid. You must build the foundations first, starting with restoring the land and its vegetation, then the herbivores that provide the prey base, then small and medium predators, before you can think about apex predators like the Asiatic lion.Our next step is the caracal, which we are preparing to reintroduce into the wild. At around a tenth of the size of a lion, the caracal is a mid-sized predator. Bringing it back is an important step toward the predators we ultimately hope to return: the leopard, the cheetah and, in the long term, the lion.The caracals will be collared so we can track their movements in real time. That will show us how they interact with other predators, such as our wild wolves, and help us assess the effectiveness of our ranger teams. It will also help us work with local communities on practical solutions to potential challenges between people and wildlife.Our wild Arabian wolf population already shows that the reserve is supporting predators. For a lion, we need wild herbivore populations that sustain themselves, with enough medium and large prey such as sand gazelles, ostriches and oryx. Once we are confident of that, and the caracals are thriving, we can start to look at larger predators. Q: In October, 38 sand gazelles were introduced to the solar park serving AMAALA. How large is the herd, and when do you expect to release gazelles into the wild?A: In total, we have more than 100 sand gazelles across four husbandry areas, including the 38 released into the solar park in October. We are expecting the first newborn in the solar park this month. Sand gazelles typically give birth in winter as the weather cools.The advantage of using the solar park is that the animals have space to develop wild behaviors. They have already separated into herds and are becoming territorial, as they would in the wild. In 2027, we will release the animals into a wild sanctuary about two and a half times the size of the Sir Bani Yas Island wildlife sanctuary in the United Arab Emirates. Q: The reserve stretches from the mountains to the Red Sea. Where would you take someone to show them how the two are connected?A: I would take them to Wadi al-Disah at dawn, as the morning light turns the sandstone rocks a pinky gold color and you can hear the sound of water flowing.In a country with no permanent rivers, this oasis is the cradle of life and the living artery connecting our mountains to the Red Sea. Year-round freshwater springs have sustained life here for over 30,000 years. Water soaks through the wadi floor to recharge ancient aquifers and carries nutrients from the volcanic highlands to the coast, where they nourish our mangroves and coral reefs.Wadi al-Disah is one of seven sites included in the Bioclimatic Refugia of Western Arabia on UNESCO’s World Heritage Tentative List. More than 200 plant species thrive here. High on the cliffs, ibex leap from ledge to ledge and nesting griffon vultures circle overhead. Petroglyphs dating back 5,000 to 6,000 years overlook palm groves and spring-fed orchards famous for their mangoes.The wadi was once under heavy pressure from unregulated tourism, litter, graffiti, overgrazing and off-road driving. Seven years on from the reserve’s establishment, vegetation cover is expanding and our records show ibex populations are growing again. Q: Across a reserve of 24,500 square kilometers, how do you decide which habitats to restore first?A: One of the first priorities is to identify the areas of highest ecological value. None of the reserve’s 15 ecosystems exists in isolation. Each is connected to the next.Our mangroves were one of our first priorities. The reserve is home to some of the northernmost gray mangroves on Saudi Arabia’s Red Sea coast. They cover just 0.8 square kilometers, yet they protect the coastline from erosion, store carbon in their roots and sediment, and provide nurseries for juvenile fish. They also provide habitat for resident and migratory birds, including the sooty falcon.Unmanaged grazing meant the reserve’s mangroves were dwindling. Five years later, grazing restrictions and daily coastline patrols on foot and by boat have led to a surge in new saplings, without any planting. Q: What would the marine rangers show us today that was difficult to see a few years ago?A: The first thing you would notice is that over a third of our marine rangers are women. The reserve is home to the Middle East’s first female sea ranger corps. These local women are out on boat patrol every day, undertaking the same duties as their male counterparts.Along the coast, they would show you where the mangroves are expanding and reseeding naturally. Out on the water, we are seeing more dugongs, including a mother and calf, with sightings now weekly. Very little is known about them in the Red Sea, where they live in small, scattered populations. Regular sightings are a sign that our seagrass meadows, which dugongs depend on for food, can support them.Underwater, our rangers are also making cultural discoveries as we start to map the shipwrecks off the coast. The Red Sea’s rich maritime history is written on our seabed. **media[2803917]** Q: Can you recall a time when a local resident’s knowledge changed a decision in the field?A: We have started a rangeland management program with local livestock owners to reduce grazing pressure and restore overgrazed land. After an initial trial, we are now setting up our fourth rangeland management area.In Ayn Sokhna, near Ashwaq, we were explaining to resident pastoralists the idea of leaky weirs, low barriers of loose stone built across eroded gullies to slow rainwater and help the land recover. It turned out this was an old practice that had fallen away. We were shown by Abu Aboenad, a local livestock owner, how water used to move through the area and where the weirs would work best. We built them there.The leaky weirs held through the first winter rains, and vegetation is starting to come back. Without this connection to the land the project would have taken longer and may have failed. Q: You previously led iSimangaliso Wetland Park in South Africa. What have communities here taught you about managing this reserve?A: Unlike iSimangaliso and many other conservation areas in southern Africa, there is no fence between the reserve and its communities. Approximately 150,000 people live in the reserve, mostly in its two urban centers.Our community team and rangers, who are all from the reserve, remind me that people see and feel sincerity, that trust is earned and that integrity is key. If we don’t know, we say so. If we are working it out, we say so. We listen and don’t make false promises.Residents have helped shape urban plans through interviews. Fisheries workshops have helped us understand local fishing practices and their economic importance. I would say there is a higher level of working things out together here than there was at iSimangaliso, and more testing of ideas through pilot projects. Q: Beyond the planned wildlife releases, what should readers watch for in 2027?A: We have dedicated the last five years to baseline surveys to understand the reserve’s biodiversity, from plants and corals to bats and birds. Our focus in 2027 is to bring these studies to life.They give us a living map. Next year we’re layering in live tracking data across land and sea, from caracals, sand cats, ibex and wolves to vultures, sea turtles and dugongs. This will show us how wildlife uses these ecosystems and help us target our conservation work."
+      "published": "Sat, 05 Dec 2026 20:16:58 +0300",
+      "summary": "RIYADH — Coalition forces had launched a firm military response operation against the terrorist Houthi militia. This was announced by Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen. He said that the operation comes in response to the terrorist Houthi militia’s targeting of civilians and civilian objects in Saudi Arabia. Maj. Gen. Al-Maliki said that the Coalition forces had asked civilians to evacuate the Yemen Petroleum Company site at Al-Sabaha Central Station in Sanaa, as shown on the map, for their safety."
     },
     {
       "source": "Saudi Gazette",
-      "title": "Justice Ministry takes action against lawyers over professional misconduct on social media",
-      "title_zh": "司法部对在社交媒体上存在职业不当行为的律师采取行动",
-      "url": "https://saudigazette.com.sa/article/666725/saudi-arabia/saudi-justice-ministry-takes-action-over-lawyers-misconduct-on-social-media",
+      "title": "Saudi, Iranian FMs discuss diplomatic efforts to resolve outstanding issues at Doha Forum",
+      "title_zh": "沙特和伊朗外长在多哈论坛上讨论通过外交努力解决悬而未决的问题",
+      "url": "https://saudigazette.com.sa/article/666751/saudi-arabia/saudi-iranian-fma-discuss-diplomatic-efforts-to-resolve-outstanding-issues-at-doha-forum",
       "region": "Saudi Arabia",
-      "published": "Fri, 04 Dec 2026 04:22:16 +0300",
-      "summary": "RIYADH — The Ministry of Justice has identified violations of the Law of Legal Practice and the rules of professional conduct for lawyers on social media platforms.The ministry said on Thursday a licensed lawyer had published misleading information regarding marital rights and obligations, contradicting the rights guaranteed to women under Saudi laws and violating the lawyer’s professional duties.The ministry also detected a case involving a non-Saudi legal consultant impersonating a lawyer, offering paid legal consultations and engaging in activities to recruit lawyers of a particular nationality, with the facilitation of his employing lawyer, in violation of the Law of Legal Practice.The first lawyer has been summoned for questioning, while the legal consultant has been referred to the Public Prosecution and his employing lawyer has been referred for investigation to complete the necessary legal procedures.The ministry called on all lawyers to comply with the laws, regulations and rules governing the legal profession.It stressed that it would not hesitate to take legal action against any violations to safeguard the rights of beneficiaries and uphold the integrity and standing of the legal profession."
+      "published": "Sat, 05 Dec 2026 16:50:03 +0300",
+      "summary": "DOHA — Saudi Foreign Minister Prince Faisal bin Farhan met with Iranian Foreign Minister Abbas Araghchi on Saturday on the sidelines of the Doha Forum 2026 where they discusses the regional developments. During the meeting, the two ministers discussed bilateral relations and the latest regional developments, as well as efforts to address outstanding issues through dialogue and diplomatic means in a manner that contributes to enhancing regional security and stability. The meeting was attended by Prince Dr. Abdullah bin Khalid bin Saud Al-Kabeer, Director General of the General Department of Policy Planning; Prince Musab bin Mohammed Al-Farhan, Advisor to the Foreign Minister for Political Affairs; Mohammed Al-Yahya, Advisor to the Foreign Minister; and Manal Radwan, Advisor and Envoy of the Foreign Minister for Negotiations and Peace Efforts."
     },
     {
       "source": "Saudi Gazette",
-      "title": "Abdullah Kamel calls for Saudi-Indonesian partnership to tap $2.4 trillion global halal market",
-      "title_zh": "阿卜杜拉·卡米勒呼吁沙特与印度尼西亚建立合作伙伴关系，以开拓规模达 2.4 万亿美元的全球清真市场",
-      "url": "https://saudigazette.com.sa/article/666724/saudi-arabia/abdullah-kamel-calls-for-saudi-indonesian-partnership-to-tap-24-trillion-global-halal-market",
+      "title": "Saudi Arabia strongly condemns attack on workers&#039; camp in Pakistan",
+      "title_zh": "沙特阿拉伯强烈谴责针对巴基斯坦工人营地的袭击",
+      "url": "https://saudigazette.com.sa/article/666750/saudi-arabia/saudi-arabia-strongly-condemns-attack-on-workers-camp-in-pakistan",
       "region": "Saudi Arabia",
-      "published": "Fri, 04 Dec 2026 04:19:41 +0300",
-      "summary": "BALI — Chairman of the Federation of Saudi Chambers Sheikh Abdullah Saleh Kamel called for strengthening economic cooperation between Saudi Arabia and Indonesia and capitalizing on opportunities in the global halal market, estimated at $2.4 trillion, through cooperation in halal certification, joint production and manufacturing.Speaking alongside Saudi Minister of Investment Fahad Al-Saif during a panel discussion at the New Asia Forum on the Indonesian island of Bali, Kamel emphasized the importance of empowering the private sector to lead economic and investment partnerships between Gulf and Asian countries.He noted that the private sector had historically been at the forefront of building commercial ties with Asia, citing the centuries-old journeys of Arab merchants from the Gulf region to Asian islands.Today, he said, the private sector is returning to Asia with a renewed spirit of partnership.Kamel stressed that governments should focus on establishing policies, legislation and procedures that enable businesses to operate, emphasizing that sovereign wealth funds should support and empower the private sector rather than compete with it.He pointed out that Indonesia represents Saudi Arabia’s largest market in the Hajj and Umrah sector, while the halal market provides another economic link between the two countries.The halal economy, he noted, extends beyond food and beverages to encompass tourism, finance, cosmetics and other industries.Kamel underscored the importance of approaching the halal market from an economic perspective, with a focus on capturing market share.He said cooperation between Saudi Arabia and Indonesia in halal certification, joint production and manufacturing could enable both countries to tap into a vast global market.Turning to the Saudi economy, Kamel described Saudi Vision 2030 as the cornerstone of the Kingdom’s ongoing transformation, praising the role of Crown Prince and Prime Minister Mohammed bin Salman in empowering the private sector.He highlighted the private sector’s growing role as a partner to the government and a contributor to policymaking, expressing optimism about the future of the Saudi economy."
+      "published": "Sat, 05 Dec 2026 16:32:26 +0300",
+      "summary": "RIYADH — The Ministry of Foreign Affairs expressed Saudi Arabia's strong condemnation and denunciation of the armed attack targeting a camp housing workers at the Reko Diq mine in Balochistan Province in Pakistan. The attack resulted in several deaths and injuries and in a number of people being taken captive.Saudi Arabia affirmed its rejection of all forms of violence and terrorism and of the targeting of civilians and innocent people. The ministry reiterated the Kingdom’s firm rejection of such criminal acts, which is incompatible to all humanitarian values and principles.The Kingdom extended its sincere condolences and sympathy to the families of the victims and to the government and people of Pakistan. It wished the injured a speedy recovery and safety for those held captive."
     },
     {
       "source": "Saudi Gazette",
-      "title": "Saudi, Greek defense ministers discuss military cooperation in phone call",
-      "title_zh": "沙特、希腊国防部长在通话中讨论军事合作",
-      "url": "https://saudigazette.com.sa/article/666723/saudi-arabia/saudi-greek-defense-ministers-discuss-military-cooperation-in-phone-call",
+      "title": "Coalition foils Houthi attack on Farasan power station",
+      "title_zh": "联军挫败胡塞武装对法拉桑发电站的袭击",
+      "url": "https://saudigazette.com.sa/article/666749/saudi-arabia/coalition-foils-houthi-attack-on-farasan-power-station",
       "region": "Saudi Arabia",
-      "published": "Fri, 04 Dec 2026 00:12:42 +0300",
-      "summary": "RIYADH — Saudi Minister of Defense Prince Khalid bin Salman held a phone call with the Greek Minister of National Defense Nikos Dendias.During the call, the ministers discussed ways to enhance military and defense cooperation between the two friendly countries. They exchanged views on regional and international developments, as well as issues of mutual interest."
+      "published": "Sat, 05 Dec 2026 15:08:44 +0300",
+      "summary": "FARASAN — The Coalition to Support Legitimacy in Yemen thwarted an attempted attack by the Houthi terrorist militia on a power generation station on Farasan Island. In a statement, Coalition spokesperson Maj. Gen. Turki Al-Malki confirmed that the attempted attack targeting the power generation facility had been foiled. Al-Malki warned that the Houthi militia’s terrorist acts targeting civilians and civilian objects would not go unpunished."
     },
     {
       "source": "Saudi Gazette",
-      "title": "HR Ministry launches Mulaim program to improve vocational training for persons with disabilities",
-      "title_zh": "人力资源部推出Mulaim计划，以改善残疾人的职业培训",
-      "url": "https://saudigazette.com.sa/article/666722/saudi-arabia/hr-ministry-launches-mulaim-program-to-improve-vocational-training-for-persons-with-disabilities",
+      "title": "Houthi ballistic missile strikes Farasan Port, causing limited damage",
+      "title_zh": "胡塞武装的弹道导弹袭击法拉桑港，造成有限的破坏",
+      "url": "https://saudigazette.com.sa/article/666745/saudi-arabia/houthi-ballistic-missile-strikes-farasan-port-causing-limited-damage-and-no-injuries",
       "region": "Saudi Arabia",
-      "published": "Thu, 03 Dec 2026 23:46:37 +0300",
-      "summary": "RIYADH — The Ministry of Human Resources and Social Development has launched the Mulaim Program to coincide with the International Day of Persons with Disabilities. The program aims to accredit vocational training programs for persons with disabilities to ensure their suitability, in partnership with the Technical and Vocational Training Corporation (TVTC) and the Human Resources Development Fund (HRDF).The program seeks to improve the quality of vocational training and ensure that programs are aligned with the abilities and needs of persons with disabilities, as well as labor market requirements, thereby enhancing employment opportunities and promoting economic empowerment.The program represents a new phase in the development of the vocational training system for persons with disabilities and strengthens the ministry’s regulatory and supervisory role under the Regulations for Social and Vocational Programs for Persons with Disabilities.The ministry issues a Mulaim Certificate of Suitability for training programs that meet the approved standards. It works in coordination with the TVTC, which licenses training programs, and the HRDF, which supports and implements programs through its strategic partnerships.The program is based on standards that take into account the type and severity of disability. These include providing theoretical and practical training, supplying assistive technologies and reasonable accommodations, preparing suitable training materials, and employing qualified trainers.The standards also require programs to be delivered at facilities that meet accessibility requirements and hold the ministry’s Mowaamah Certificate, and training outcomes to be aligned with labor market needs.The ministry has called on entities and training centers wishing to offer vocational training programs for persons with disabilities to meet the approved standards and apply for certification of their programs’ suitability, thereby strengthening their role as partners in the vocational training and empowerment system."
+      "published": "Sat, 05 Dec 2026 12:18:00 +0300",
+      "summary": "FARASAN — The Coalition to Support Legitimacy in Yemen announced that a ballistic missile launched by the Houthi terrorist militia struck the quay at Farasan Port, causing limited material damage but no injuries. Coalition spokesperson Maj. Gen. Turki Al-Malki confirmed that the attack targeted the port’s quay, a structure alongside the water where vessels dock to load and unload passengers or cargo. Al-Malki warned that attacks by the Houthi terrorist militia against civilians and civilian objects would be met with a response."
     },
     {
       "source": "Saudi Gazette",
-      "title": "Hajj Minister, Attorney General sign MoU to strengthen cooperation in protecting pilgrims’ rights",
-      "title_zh": "朝觐事务大臣与总检察长签署谅解备忘录，以加强在保护朝觐者权利方面的合作",
-      "url": "https://saudigazette.com.sa/article/666721/saudi-arabia/hajj-minister-attorney-general-sign-mou-to-strengthen-cooperation-in-protecting-pilgrims-rights",
+      "title": "Coalition intercepts Houthi missile and drone targeting Riyadh region",
+      "title_zh": "联军拦截了瞄准利雅得地区的胡塞导弹和无人机",
+      "url": "https://saudigazette.com.sa/article/666742/saudi-arabia/coalition-intercepts-houthi-missile-and-drone-targeting-riyadh-region",
       "region": "Saudi Arabia",
-      "published": "Thu, 03 Dec 2026 23:04:00 +0300",
-      "summary": "RIYADH — The Public Prosecution and the Ministry of Hajj and Umrah signed a memorandum of understanding (MoU) on Thursday to strengthen cooperation in protecting the rights of Hajj and Umrah pilgrims.The agreement was signed in the presence of Minister of Hajj and Umrah Tawfiq Al-Rabiah and Attorney General and Chairman of the Public Prosecution Council Dr. Khalid Al-Yousef at the Public Prosecution’s headquarters in Riyadh. The MoU aims to leverage the two entities’ shared capabilities and expertise to protect pilgrims’ rights and prevent violations related to Hajj and Umrah services, in accordance with their respective statutory mandates.Areas of cooperation include developing and implementing multilingual awareness programs to inform pilgrims of their rights, exploring opportunities for technical integration and connectivity, and exchanging reports and information based on each entity’s mandate and needs. The agreement also provides for joint training programs and workshops, as well as studies and research to analyze indicators and patterns of violations associated with Hajj and Umrah services.The MoU is part of the Public Prosecution’s efforts to enhance coordination in protecting pilgrims’ rights. It aims to define roles and responsibilities, facilitate coordination with the Ministry of Hajj and Umrah and other relevant entities, and support the development of preventive measures and coordination mechanisms to improve the experience of Hajj and Umrah pilgrims."
+      "published": "Sat, 05 Dec 2026 11:35:01 +0300",
+      "summary": "RIYADH — The Coalition to Support Legitimacy in Yemen intercepted and destroyed a ballistic missile and a drone launched toward the Riyadh region, as Civil Defense issued emergency warnings in the Riyadh region and Farasan Governorate. Early Saturday morning, Coalition spokesperson Maj. Gen. Turki Al-Malki announced that air defenses had intercepted and destroyed a ballistic missile launched by the Houthi terrorist militia toward the Riyadh region. Later that morning, the Coalition confirmed the interception and destruction of a drone launched by the militia toward the same region. Meanwhile, the General Directorate of Civil Defense issued warnings through the National Early Warning Platform for Emergencies in the Riyadh region and Farasan Governorate. The first warning was issued in the Riyadh region early Saturday morning, followed by another in Farasan Governorate late that morning, alerting residents to potential danger. Civil Defense urged residents receiving emergency alerts to remain calm, follow official instructions and immediately seek shelter in the nearest safe location, preferably inside a building or an interior room away from windows. The authority also urged the public to report emergencies by calling 911 in Makkah, Madinah, Riyadh and the Eastern Province, or 998 in other parts of the Kingdom, and to follow instructions issued through official channels."
     }
   ]
 }
